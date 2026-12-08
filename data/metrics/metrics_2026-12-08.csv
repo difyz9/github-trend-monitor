@@ -1,0 +1,2372 @@
+name,stars,collected_at,domain
+Altena-Works/Lux,33,2026-12-08,Long Context
+iamtatsuki05/distalkv,0,2026-12-08,Long Context
+AlbertYang514/local-model-serve,0,2026-12-08,Speculative Model
+biggs-100/EHLM,0,2026-12-08,Long Context
+davidmgreene/qwen38-legal-longctx-findings,0,2026-12-08,Long Context
+Ivan-Kucherov/RWKV7-Extended,0,2026-12-08,Long Context
+WANAB3/photon-r9700,0,2026-12-08,Long Context
+kortega90/ia-box-heterogeneous-inference-research,0,2026-12-08,Long Context
+Yifeng123589/context-cliff-verbosity-drift,0,2026-12-08,Long Context
+Fcam34/C2Mamba,0,2026-12-08,Long Context
+ZhiOffical/dsh-context-roller,1,2026-12-08,Long Context
+rag-cloud/MambaFPN,0,2026-12-08,Long Context
+jin-zoul/DB-MambaDiff,0,2026-12-08,Long Context
+darkseid-arch/RS-MambaSeg,0,2026-12-08,Long Context
+gsixo/mamba4rec-exp,0,2026-12-08,Long Context
+xauter/MCT-Mamba,0,2026-12-08,Long Context
+sebvstianlopz/Mambas-Shack-,1,2026-12-08,Long Context
+Whoismamba/mambamotion-ai,0,2026-12-08,Long Context
+darkseid-arch/DiffMamba,0,2026-12-08,Long Context
+KAU-QuantumAILab/fkan_mamba_access,0,2026-12-08,Long Context
+bertapinheiro715-netizen/-mamba-mqcnn-precipitation,1,2026-12-08,Long Context
+sadia-inamulhaq/Frequency-Aware-Mamba,0,2026-12-08,Long Context
+GondelaPuneeth/HoloMamba-X,0,2026-12-08,Long Context
+Bommireddy1702/TwoStage-Mamba-LiDAR3D,0,2026-12-08,Long Context
+mojtabajafarzadeh/miro,1,2026-12-08,Long Context
+sadia-inamulhaq/Frequency-Aware-,0,2026-12-08,Long Context
+darkseid-arch/ReSMamba,0,2026-12-08,Long Context
+JackOtsig/ssmm,0,2026-12-08,Long Context
+Shizcon/ssms,0,2026-12-08,Long Context
+BRT-cloud/ssms-market,0,2026-12-08,Long Context
+morgane-henry/spatial_SSM,0,2026-12-08,Long Context
+MuratBerkBuz/SSM-optimization-tuning,0,2026-12-08,Long Context
+ajay12singh/Sql-SSMS--practice-,0,2026-12-08,Long Context
+Acetar/cms-mis-ssm,0,2026-12-08,Long Context
+ejajmahmud/tts-ssml-prosody-chunker,0,2026-12-08,Long Context
+AmmarBasha2011/apl-mypy_boto3_ssm,0,2026-12-08,Long Context
+MyatMonMonKyi/aws-ssm-hub-spoke-interface-endpoints,0,2026-12-08,Long Context
+haymannko/terraform-fakeservice-ami-by-packer-ssm-s3-gatewayendpoint,0,2026-12-08,Long Context
+fatihguvenbuyukdogan-cmyk/16-TABLOLU-DOVIZ-TAKIP-SISTEMI,0,2026-12-08,Long Context
+NCA1431/music-structure-segmentation,0,2026-12-08,Long Context
+yukta-modi/aws-high-cpu-auto-remediation,0,2026-12-08,Long Context
+Jaomnes3/NasalSeg-Analysis,0,2026-12-08,Long Context
+leepinpin1225-hub/memory-chip-monitor,0,2026-12-08,Long Context
+preeti297/tinyurl-shortener,0,2026-12-08,Long Context
+clawgeek/sky-take-out,0,2026-12-08,Long Context
+MdFaizuddin-Mujahid/AWS-3-tier-web-architecture,1,2026-12-08,Long Context
+erenucar3461-tech/inverted-pendulum-pid-lqr,0,2026-12-08,Long Context
+zouyuxuan122/Deepseek-Harness-EAC,4012,2026-12-08,AI Agent
+ningbainb/deepseek-harness-desktop,986,2026-12-08,AI Agent
+Claycui828/ASu-resume-skills,486,2026-12-08,AI Agent
+squall01337/mixamo-llm-mocap,488,2026-12-08,AI Agent
+shanliuling/dsh-image-gen,2058,2026-12-08,AI Agent
+yetone/cumora,4271,2026-12-08,AI Agent
+s1dashu/ip-as-logo-skill,6837,2026-12-08,AI Agent
+ryzqi/learn-agent,456,2026-12-08,AI Agent
+xuanyuanzhifeng/dsh-plugin-agent-workflow,343,2026-12-08,AI Agent
+ysr666/dsh-vision-router,1316,2026-12-08,Multi-modal
+ccch1mneyyy/dsh-TUI,8796,2026-12-08,AI Agent
+soumatheusgomes/vibe-coding-toolkit,2635,2026-12-08,AI Agent
+tettethu/VibeGame,410,2026-12-08,AI Agent
+Zyrexnn/Cybermes,1098,2026-12-08,AI Agent
+HanyuanWang/LiveStream-Agent-Studio,2071,2026-12-08,AI Agent
+yanliudesign/mono-color-skill,3797,2026-12-08,AI Agent
+rome-os/rome,1086,2026-12-08,AI Agent
+ApodexAI/FrontierAgent,5459,2026-12-08,AI Agent
+tabtin-ai/TabTin,457,2026-12-08,AI Agent
+hardbeat920/monocode,4321,2026-12-08,AI Agent
+bighadj22/codflow,438,2026-12-08,AI Agent
+kgoedecke/doop,2613,2026-12-08,AI Agent
+Neko3000/deepseek-whalechan,587,2026-12-08,AI Agent
+wkbin/taixu,201,2026-12-08,AI Agent
+ADScanPro/Claude-AD,228,2026-12-08,AI Agent
+nateherkai/scroll-craft,5802,2026-12-08,AI Agent
+ericlitman/open-pstack,612,2026-12-08,AI Agent
+yeswehack/claude-kit,407,2026-12-08,AI Agent
+totec448-spec/chat-on-steroids,5914,2026-12-08,AI Agent
+op7418/guizang-yingzao-skill,546,2026-12-08,AI Agent
+AlephAITech/DoubaoWorkGuide,282,2026-12-08,AI Agent
+Continuum-AI-Corp/OrcaReplay,1287,2026-12-08,AI Agent
+zhu1090093659/dsh-trading,388,2026-12-08,AI Agent
+Tcotl/AgentCapture,212,2026-12-08,AI Agent
+BoardUI/boardui,1498,2026-12-08,AI Agent
+JordyZomer/lemmalog,356,2026-12-08,AI Agent
+QwenLM/E-CommerceBench,138,2026-12-08,AI Agent
+anthropics/commerce-agents,3581,2026-12-08,AI Agent
+jarrenrocks/bot-crossing,925,2026-12-08,AI Agent
+Mercor-Intelligence/ApexAgents-SkyRL-Recipe,230,2026-12-08,AI Agent
+Nanako0129/sepia,4058,2026-12-08,AI Agent
+SpatiaOS/Procedura,505,2026-12-08,AI Agent
+ashutoshsinghpr7/wikiskill,296,2026-12-08,AI Agent
+2akouwu/reverify,1365,2026-12-08,AI Agent
+vicoa-ai/vicoa,562,2026-12-08,AI Agent
+ZJU-REAL/Easel,5254,2026-12-08,AI Agent
+camilleroux/genart-skill,202,2026-12-08,AI Agent
+s0xDk/refactoring-ui-skill,718,2026-12-08,AI Agent
+gozen3ji/consulting-pptx-skill,1688,2026-12-08,AI Agent
+sharptoolbox/ontology-driven-dev,593,2026-12-08,AI Agent
+qunqin24/Pulse,691,2026-12-08,AI Agent
+ARahim3/kaggle-tpu-lab,835,2026-12-08,AI Agent
+Misty-Star/OpenWangShen,3,2026-12-08,AI Agent
+yangchen0226/lingo-ai,3,2026-12-08,AI Agent
+fjordingress/darkwood-trainer-studio,2,2026-12-08,AI Agent
+yihannangua/memory-playbook,2,2026-12-08,AI Agent
+victoralcazardev/skills,2,2026-12-08,AI Agent
+Exia-bsw/antigravity-task-watchdog,2,2026-12-08,AI Agent
+jihe520/t3-bot-template,2,2026-12-08,AI Agent
+locodxd/AgentBot,2,2026-12-08,AI Agent
+anonbreak/MAHI-KIT,3,2026-12-08,AI Agent
+czb222/deepseek-harness-obsidian,1,2026-12-08,AI Agent
+z34ii/ai-chat-assistant,1,2026-12-08,AI Agent
+TTllTTa/wechat-llm-agent,1,2026-12-08,AI Agent
+Mashiro0619/Sokami,1,2026-12-08,AI Agent
+imurodl/igsweep,1,2026-12-08,AI Agent
+Amres-1696/chat-liaoji,1,2026-12-08,AI Agent
+rubykachu/agent-real-talk,1,2026-12-08,AI Agent
+cmakemason60966/wrestling-empire-mod-kit,1,2026-12-08,AI Agent
+pasquale95/oh-my-pi-code,1,2026-12-08,AI Agent
+mutawakkilabdullahi82-sys/noon-cli,1,2026-12-08,AI Agent
+mamabuku/BlackLive,1,2026-12-08,AI Agent
+KamiNeko-pre/ShopMind,1,2026-12-08,RAG
+AbdurrehmanSubhani/whatsapp-agents-mcp,1,2026-12-08,AI Agent
+bugparty/miniswe-cpp,1,2026-12-08,AI Agent
+fangnster/applymentor,1,2026-12-08,AI Agent
+zanex-dev/jizaihou,1,2026-12-08,AI Agent
+AGE-1000/dsh-visualstudio-using,1,2026-12-08,AI Agent
+SHZXZ/ayugram-rich-notify,1,2026-12-08,AI Agent
+kumarjayaranga/agent-pepa-mobile,1,2026-12-08,AI Agent
+Daronely/jar-bug-hunter,1,2026-12-08,AI Agent
+XINGHE-CN/trae-breakarmor,1,2026-12-08,AI Agent
+startGalway/part-hunter,1,2026-12-08,AI Agent
+httplockfile27/qwen3-tts-12hz-portable,0,2026-12-08,AI Agent
+wheatear3935/aws-terraform-finops-mcp,0,2026-12-08,AI Agent
+mike22890/agent-self-audit,0,2026-12-08,AI Agent
+agay12/excuse-off-w3,0,2026-12-08,AI Agent
+grovegha/ciel-raphael-partner,0,2026-12-08,AI Agent
+lianzhang132/u-neon-autonomous-47-tabs-one-typo-a9683fde,0,2026-12-08,AI Agent
+Pruitt63266/wav2vec2-base-portable-studio,0,2026-12-08,AI Agent
+saffronkeystone47962/sdk-raydium-sniper-win64,0,2026-12-08,AI Agent
+verandamason60000/xt-com-sniper-config,0,2026-12-08,AI Agent
+Bose93331/suno-udio-stem-splitter-pro-config,0,2026-12-08,AI Agent
+tcpbenchmark/chain-rabby-wallet-pro-win64,0,2026-12-08,AI Agent
+binarygoldleaf44/simutrans-trainer-studio,0,2026-12-08,AI Agent
+dew695/byte-exchange-sniper-win64,0,2026-12-08,AI Agent
+Isaiahs513/rumble-mod-portable,0,2026-12-08,AI Agent
+stubby2157/cardano-node-sniper-win64,0,2026-12-08,AI Agent
+traefik57/bendy-ink-machine-mod-portable,0,2026-12-08,AI Agent
+functor57/hoppy-sniper-portable,0,2026-12-08,AI Agent
+scaffoldlistener/bygone-nether-mod-config,0,2026-12-08,AI Agent
+acornbalancer/esports-manager-2026-trainer-studio,0,2026-12-08,AI Agent
+bracket97/sven-co-op-trainer-win64,0,2026-12-08,AI Agent
+timber8759/bthps3-trainer-kit,0,2026-12-08,AI Agent
+scaffold460/crafting-tweaks-mod-win64,0,2026-12-08,AI Agent
+thymelichen/flare-sniper-config,0,2026-12-08,AI Agent
+rotor-oat/pixeldrain-pro-pack,0,2026-12-08,AI Agent
+loonbytecode/cobbledollars-cobblemon-mod-suite,0,2026-12-08,AI Agent
+connorfray/sam-agent,0,2026-12-08,AI Agent
+bronzework52/bikecontrol-trainer-studio,0,2026-12-08,AI Agent
+lylesheffield16/industrialist-script-mod,0,2026-12-08,AI Agent
+stubby2157/bee-s-fancy-mod-kit,0,2026-12-08,AI Agent
+unintended0x/zane-wechat-sync,0,2026-12-08,AI Agent
+ZKCLJW/astral-age-makefun,0,2026-12-08,AI Agent
+ildargiv/council-agent,0,2026-12-08,AI Agent
+cerulean8406/jira-linear-notion-mcp-mod,0,2026-12-08,AI Agent
+JiwooGallagher99/anime-defenders-script-mod,0,2026-12-08,AI Agent
+yeast943/revanced-manager-pro-kit,0,2026-12-08,AI Agent
+clark5411/dune-legacy-dune-trainer-kit,0,2026-12-08,AI Agent
+Alanh69/warhammer-40-000-trainer-config,0,2026-12-08,AI Agent
+monoidpuffin243/stable-zero123-portable-config,0,2026-12-08,AI Agent
+AskLingShu/lingshu-classics-mcp,0,2026-12-08,RAG
+fletchercmake/unstable-smp-ffa-script-config,0,2026-12-08,AI Agent
+Frances3012/arbitrum-sniper-win64,0,2026-12-08,AI Agent
+spruce44/pigface-mod-x64,0,2026-12-08,AI Agent
+tlsrustlang46/etabs-pro-kit,0,2026-12-08,AI Agent
+coilreducer/bioshock-infinite-trainer-kit,0,2026-12-08,AI Agent
+oasis-beacon/fluxus-executor-script-portable,0,2026-12-08,AI Agent
+fortran53089/steelseries-gg-pro-config,0,2026-12-08,AI Agent
+bhogan701/cat-battles-script-kit,0,2026-12-08,AI Agent
+hashset651/k3b-pro-pack,0,2026-12-08,AI Agent
+donruiz16/lazydfu-mod-x64,0,2026-12-08,AI Agent
+sparktern72/commander-genius-trainer-portable,0,2026-12-08,AI Agent
+terenceh557/countryball-conquest-ww2-script-kit,0,2026-12-08,AI Agent
+rivetestuary31/hardcore-revival-mod-config,0,2026-12-08,AI Agent
+RenMeyers/simple-gallery-pro-studio,0,2026-12-08,AI Agent
+heaprabbitmq/merlins-seal-sniper-mod,0,2026-12-08,AI Agent
+luckyyesno/soccer-game,0,2026-12-08,AI Agent
+quarrymanifest36/proton-trainer-suite,0,2026-12-08,AI Agent
+Kline71151/loop-hero-trainer-suite,0,2026-12-08,AI Agent
+lukeivers/stratum,0,2026-12-08,AI Agent
+garrett11096/programmer-art-fix-mod-x64,0,2026-12-08,AI Agent
+l772320117-droid/tob-sales-agent,0,2026-12-08,AI Agent
+ChristaNavisa/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e,0,2026-12-08,AI Agent
+mike22890/agent-audit-kit,0,2026-12-08,AI Agent
+quic96/bart-large-mnli-portable,0,2026-12-08,AI Agent
+mutex391/sqlmap-nuclei-sec-mcp,0,2026-12-08,AI Agent
+tealjam/steamtools-manifest-dlc-pro-config,0,2026-12-08,AI Agent
+bytecode93/garry-s-kit,0,2026-12-08,AI Agent
+finch51/ball-x-pit-trainer-pack,0,2026-12-08,AI Agent
+merlinbacktrack/kontakt-8-vst3-pro-mod,0,2026-12-08,AI Agent
+ingressmarsh121/valhalla-vintageverb-vst3-pro-suite,0,2026-12-08,AI Agent
+yan450863-ui/jian-emulator,0,2026-12-08,AI Agent
+yuil7867/cull-leaves-mod-studio,0,2026-12-08,AI Agent
+TeodoroKaya7605/embeddium-rubidium-extra-mod-suite,0,2026-12-08,AI Agent
+washerratelimit/kiwi-browser-pro-kit,0,2026-12-08,AI Agent
+webhook75/captions-pro-config,0,2026-12-08,AI Agent
+brouxco/OpenCodeBox,0,2026-12-08,AI Agent
+batuhanerdemirsoftware/secure-hitl-agent,0,2026-12-08,AI Agent
+ricovazquez6182/oneshot-trainer-kit,0,2026-12-08,AI Agent
+delta632/scratch-pro-pack,0,2026-12-08,AI Agent
+LeviYoshida32792/lista-lending-sniper-config,0,2026-12-08,AI Agent
+nancyryan74/potion-craft-mod-config,0,2026-12-08,AI Agent
+engineer757/test-trainer-pack,0,2026-12-08,AI Agent
+Clyde14680/midiplusplus-trainer-kit,0,2026-12-08,AI Agent
+sablednssec57107/zaif-sniper-config,0,2026-12-08,AI Agent
+kirkmanning/libgdx-trainer-kit,0,2026-12-08,AI Agent
+sylvesterthornton/ryzom-trainer-kit,0,2026-12-08,AI Agent
+hazelstrait/golf-your-friends-trainer-kit,0,2026-12-08,AI Agent
+aiko436/hydrogen-executor-script-config,0,2026-12-08,AI Agent
+zeromq12/deep-clean-asmr-script-config,0,2026-12-08,AI Agent
+petrq12245/carnival-trainer-kit,0,2026-12-08,AI Agent
+checksum38/highway-racing-script-portable,0,2026-12-08,AI Agent
+Femke6364/evil-crawling-things-script-studio,0,2026-12-08,AI Agent
+summitmeadow36/blue-prince-mod-config,0,2026-12-08,AI Agent
+gardenbolt/wwe-smackdown-vs-trainer-mod,0,2026-12-08,AI Agent
+RobMurillo65/zolana-coin-sniper-kit,0,2026-12-08,AI Agent
+EmekaReynolds986/respackopts-mod-win64,0,2026-12-08,AI Agent
+bitsetivory106/durability-tooltip-mod-config,0,2026-12-08,AI Agent
+sambob0606/makefun-ai-secret-diary,0,2026-12-08,AI Agent
+hypervisor93/sillytavern-claude-proxy-webui,0,2026-12-08,AI Agent
+MoritzSpence42/facefusion-3-portable,0,2026-12-08,AI Agent
+TerrenceWhittaker/tom-clancy-s-mod,0,2026-12-08,AI Agent
+aa2246740/keypet,0,2026-12-08,AI Agent
+basil-meadow/bettergrassify-mod-suite,0,2026-12-08,AI Agent
+tracing282/chainner-portable-studio,0,2026-12-08,AI Agent
+certchain961/ltx-2-5-portable-studio,0,2026-12-08,AI Agent
+scraper852/a-bizarre-run-script-portable,0,2026-12-08,AI Agent
+Vaibhav007-star/autonomous-ai-research-agent,0,2026-12-08,RAG
+christinatakahashi16/fish-it-script-kit,0,2026-12-08,AI Agent
+plane552/lovable-local-ai-portable,0,2026-12-08,AI Agent
+saltruntime96/haikyuu-legends-script-portable,0,2026-12-08,AI Agent
+kortega845/axiom-sniper-studio,0,2026-12-08,AI Agent
+dockerfilemartin/pavlov-studio,0,2026-12-08,AI Agent
+linkerdjournald/dig-deep-script-portable,0,2026-12-08,AI Agent
+short83518/cyberrealistic-z-image-portable-studio,0,2026-12-08,AI Agent
+glade983/sorcerer-tower-defense-script-studio,0,2026-12-08,AI Agent
+TakumiMccormick437/incursion-red-river-suite,0,2026-12-08,AI Agent
+north1032/suno-ai-pro-portable,0,2026-12-08,AI Agent
+zenithsidecar/bedrocklaunch-trainer-kit,0,2026-12-08,AI Agent
+framearete/find-buttons-script-studio,0,2026-12-08,AI Agent
+rustlang92/cos-tv-pro-suite,0,2026-12-08,AI Agent
+prairie-forth/toribash-trainer-config,0,2026-12-08,AI Agent
+openapidijkstra/universal-pokemon-trainer-mod,0,2026-12-08,AI Agent
+queuewalnut53/globe-sniper-portable,0,2026-12-08,AI Agent
+randall167/gemini-sniper-kit,0,2026-12-08,AI Agent
+oasisvimrc28/rp-tuning-script-kit,0,2026-12-08,AI Agent
+cake85/sailor-piece-script-kit,0,2026-12-08,AI Agent
+WinfredRosario/backyard-power-tycoon-script-win64,0,2026-12-08,AI Agent
+crawlercooper/carry-glass-together-script-kit,0,2026-12-08,AI Agent
+rafters91/sifu-trainer-pack,0,2026-12-08,AI Agent
+nicholasrusso857/compound-v3-sniper-portable,0,2026-12-08,AI Agent
+joninyeleh/best-soccer-game-20261207-1600,0,2026-12-08,AI Agent
+Devfina05/u-jackxyz72-your-cat-s-name-and-why-it-s-called-that-8294ccb0,0,2026-12-08,AI Agent
+Xanquisher/argus-personal-ai-agent,0,2026-12-08,AI Agent
+aakashshukla-11/feature-pipeline,0,2026-12-08,AI Agent
+breakpoint4414/databricks-unity-mcp,0,2026-12-08,AI Agent
+mullen48/qwen3-coder-cli-agent-mcp,0,2026-12-08,AI Agent
+hectorsnyder40/udio-ai-portable,0,2026-12-08,AI Agent
+StewartOzturk/mod-organizer-mod-kit,0,2026-12-08,AI Agent
+ratelimit130/fast-food-simulator-trainer-config,0,2026-12-08,AI Agent
+flinkonyx937/runescape-trainer-portable,0,2026-12-08,AI Agent
+dixonmurray/corda-sniper-win64,0,2026-12-08,AI Agent
+cassandrasable/melonloader-vrchat-mod-studio,0,2026-12-08,AI Agent
+bigomega17/split-fiction-trainer-portable,0,2026-12-08,AI Agent
+marcuskeith148/dify-ai-portable,0,2026-12-08,AI Agent
+RefractHub/RefractHub,0,2026-12-08,AI Agent
+endpointsteward/backrooms-script-config,0,2026-12-08,AI Agent
+0721master-yhs/data-agent,0,2026-12-08,RAG
+dbt62/steam-machine-trainer-studio,0,2026-12-08,AI Agent
+iteratorbastion/content-warning-bepinex-sniper-win64,0,2026-12-08,AI Agent
+shea70/cogvideox-portable,0,2026-12-08,AI Agent
+dew128/chronos-bolt-small-portable-mod,0,2026-12-08,AI Agent
+Mccarty776/z1-battle-royale-win64,0,2026-12-08,AI Agent
+grpc89/wizard-a-gun-mod-kit,0,2026-12-08,AI Agent
+cache-wheatear/windows-media-player-pro-portable,0,2026-12-08,AI Agent
+doms99999/longtail-scout,0,2026-12-08,AI Agent
+coredumpdove/betterdiscord-pro-studio,0,2026-12-08,AI Agent
+eWolf35589/axis-allies-1942-kit,0,2026-12-08,AI Agent
+bitterntoken/car-dealer-simulator-trainer-portable,0,2026-12-08,AI Agent
+mutexcake/alex-s-mobs-mod-kit,0,2026-12-08,AI Agent
+aptx4869lsc/makefun-superbot-heist-warmup-01-674676,0,2026-12-08,AI Agent
+evelynharrell/oh-biomes-we-mod-x64,0,2026-12-08,AI Agent
+alimed123/darija-agent,0,2026-12-08,AI Agent
+oasisparquet/hyperlend-pooled-sniper-suite,0,2026-12-08,AI Agent
+breakpointridge/better-mods-button-mod-x64,0,2026-12-08,AI Agent
+JohnnieWelch/hearths-mod-studio,0,2026-12-08,AI Agent
+heisenbugtanner/evm-uniswap-v3-avalanche-sniper-portable,0,2026-12-08,AI Agent
+juliechatterjee73/pets-go-script-kit,0,2026-12-08,AI Agent
+crustindexer6993/lethal-league-blaze-mod-kit,0,2026-12-08,AI Agent
+graph816/denise-trainer-config,0,2026-12-08,AI Agent
+coverage37/army-commander-tycoon-script-portable,0,2026-12-08,AI Agent
+quicvellum/aster-bridge-sniper-portable,0,2026-12-08,AI Agent
+k9o-community/k9o-compliance-audit-agent,0,2026-12-08,AI Agent
+agay12/tabs-typo-w3,0,2026-12-08,AI Agent
+paxos21/vieneu-tts-v3-portable,0,2026-12-08,AI Agent
+walnutpacket59/flux-1-schnell-comfyui,0,2026-12-08,AI Agent
+vaultredis/rvc-voice-changer-portable,0,2026-12-08,AI Agent
+lockfile504/open-webui,0,2026-12-08,AI Agent
+perrypennington/startallback-windows-11-pro-kit,0,2026-12-08,AI Agent
+blueprintcurrying/ltx-2-5-comfyui-win64,0,2026-12-08,AI Agent
+elder46/untitled-monkey-game-script-pack,0,2026-12-08,AI Agent
+ashel-wang/lanhu-design-mcp,0,2026-12-08,AI Agent
+PiotrDeshpande/my-winter-car-mod-portable,0,2026-12-08,AI Agent
+bastiondrift95/escape-from-playtime-mod-config,0,2026-12-08,AI Agent
+dial92/btcpayserver-vault-sniper-kit,0,2026-12-08,AI Agent
+lucenescala/bitcoinwallet-management-sniper-pack,0,2026-12-08,AI Agent
+samanthae54/emotecraft-mod-x64,0,2026-12-08,AI Agent
+weaverdbt/immortality-incremental-script-config,0,2026-12-08,AI Agent
+seleniumcopperfield/just-cause-2-trainer-pack,0,2026-12-08,AI Agent
+mossquarry62/new-york-taxi-script-win64,0,2026-12-08,AI Agent
+JanSchmidt36/huma-sniper-config,0,2026-12-08,AI Agent
+RolandoPapadopoulos87/makemkv-pro-config,0,2026-12-08,AI Agent
+dockerfilejournald/podiums-vc-script-suite,0,2026-12-08,AI Agent
+VincenzoSasaki59/monopoly-script-studio,0,2026-12-08,AI Agent
+udpmanifest914/killstreak-script-config,0,2026-12-08,AI Agent
+indexgoldleaf/load-my-f-mod-pack,0,2026-12-08,AI Agent
+xenondaemon468/bloxstrap-trainer-studio,0,2026-12-08,AI Agent
+wilder4676/connector-extras-mod-suite,0,2026-12-08,AI Agent
+Huerta75/when-dungeons-arise-mod-suite,0,2026-12-08,AI Agent
+rivetquail/clipgrab-pro-studio,0,2026-12-08,AI Agent
+terence78/aio-switch-updater-trainer-config,0,2026-12-08,AI Agent
+rafterszenith78/musescore-studio-pro-win64,0,2026-12-08,AI Agent
+quinnpineda/swiperoulette-pro-mod,0,2026-12-08,AI Agent
+thatch626/namida-pro-suite,0,2026-12-08,AI Agent
+bryantdothl/phaseshift,0,2026-12-08,AI Agent
+xidear/figma2html,0,2026-12-08,AI Agent
+ZKCLJW/btc-tomorrow-makefun,0,2026-12-08,AI Agent
+Kiowayyy2109/makefun-u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc,0,2026-12-08,AI Agent
+kevincc12578-design/fde-field-guide,0,2026-12-08,AI Agent
+olsen15/clip-vit-large-portable,0,2026-12-08,AI Agent
+elif4963/rvc-v2-realtime-ai-portable-pack,0,2026-12-08,AI Agent
+rooseveltwatanabe/facefusion-3-1-ai-portable-config,0,2026-12-08,AI Agent
+artifact863/robinhood-sniper-portable,0,2026-12-08,AI Agent
+vimrc585/bitexen-sniper-mod,0,2026-12-08,AI Agent
+oasis-nightjar/swift-roblox-executor-script-kit,0,2026-12-08,AI Agent
+birch459/skyboxify-mod-kit,0,2026-12-08,AI Agent
+quictrail7682/figure-markets-sniper-suite,0,2026-12-08,AI Agent
+LuisCasey3067/comfyui-inpaint-workflow-workflow-mod,0,2026-12-08,AI Agent
+elijah3099/winutil-christitus-windows-pro-pack,0,2026-12-08,AI Agent
+consensus69/minder-pro-config,0,2026-12-08,AI Agent
+gchatrian/olaf,0,2026-12-08,AI Agent
+tsteiner2492/moondiety-hub-script-mod,0,2026-12-08,AI Agent
+ygunasekhar72-ops/freehand-mobile,0,2026-12-08,AI Agent
+wheatear71/plutus-sniper-mod,0,2026-12-08,AI Agent
+paxos45/socom-legacy-mod-kit,0,2026-12-08,AI Agent
+ksharma40/alterum-mod-config,0,2026-12-08,AI Agent
+gordonmacias97/dedust-ton-studio,0,2026-12-08,AI Agent
+bracketqueue381/wespeaker-voxceleb-mod-kit,0,2026-12-08,AI Agent
+cachefletcher1175/burnout-revenge-trainer-mod,0,2026-12-08,AI Agent
+opcode965/outward-mod-x64,0,2026-12-08,AI Agent
+kettlecallback51/street-life-remastered-script-config,0,2026-12-08,AI Agent
+trailslate996/e19-cobblemon-minimap-mod-kit,0,2026-12-08,AI Agent
+loaf75/horse-life-script-kit,0,2026-12-08,AI Agent
+iteratorsegfault/bellwright-trainer-kit,0,2026-12-08,AI Agent
+archwayistio812/battletech-trainer-suite,0,2026-12-08,AI Agent
+graphecho/volcano-princess-trainer-config,0,2026-12-08,AI Agent
+daanwylie198/cat-mcgee-sniper-studio,0,2026-12-08,AI Agent
+rampartcanyon5060/blackhole-music-player-pro-studio,0,2026-12-08,AI Agent
+interrupt686/concrete-sniper-config,0,2026-12-08,AI Agent
+wharf527/simple-rich-discord-mod-suite,0,2026-12-08,AI Agent
+llvmnginx/expanded-delight-mod-config,0,2026-12-08,AI Agent
+ACCSCI/Tarmac,0,2026-12-08,AI Agent
+sdpwh7-ux/windows-gpu-llm-maxout,0,2026-12-08,AI Agent
+makefilehaproxy/forge-webui,0,2026-12-08,AI Agent
+vectorbarrier97/wan2-2-comfyui,0,2026-12-08,AI Agent
+QWERAAAAAA/queryweave,0,2026-12-08,RAG
+myers72/gydoo-pro-config,0,2026-12-08,AI Agent
+metercopper/cardinal-components-api-mod-config,0,2026-12-08,AI Agent
+wzhaoMS/ai-carry,0,2026-12-08,AI Agent
+probe95/shadows-doubt-mod-config,0,2026-12-08,AI Agent
+monchorox/pocket-jarvis,0,2026-12-08,AI Agent
+ValentinFrost866/google-veo-pro-pack,0,2026-12-08,AI Agent
+shood8366/filmcraft-pro-suite,0,2026-12-08,AI Agent
+cedarjasper76/atlas-config,0,2026-12-08,AI Agent
+attila9084/fabfilter-pro-g-vst3-pro-config,0,2026-12-08,AI Agent
+refactor2393/dnschain-sniper-config,0,2026-12-08,AI Agent
+nimbus50/fedimint-sniper-config,0,2026-12-08,AI Agent
+amber34345/bitcoin-php-sniper-config,0,2026-12-08,AI Agent
+kubernetesbigomega/keywe-mod-studio,0,2026-12-08,AI Agent
+deltamarble67133/project-slayers-script-portable,0,2026-12-08,AI Agent
+prometheusrampart/pet-store-tycoon-script-mod,0,2026-12-08,AI Agent
+aptx4869lsc/makefun-best-soccer-game-20261207-1600,0,2026-12-08,AI Agent
+yield-carter/tekken-7-trainer-config,0,2026-12-08,AI Agent
+owlport/yung-s-bridges-mod-suite,0,2026-12-08,AI Agent
+KurtGross83898/xofn-protocol-sniper-suite,0,2026-12-08,AI Agent
+cronjobsignaller/speed-draw-script-config,0,2026-12-08,AI Agent
+kGomez9462/robosats-sniper-kit,0,2026-12-08,AI Agent
+MertkanFirlar/claude-skia-game-skills,0,2026-12-08,AI Agent
+Femke655/control-resonant-trainer-kit,0,2026-12-08,AI Agent
+MaxwellWarner62/docling-layout-heron-portable-suite,0,2026-12-08,AI Agent
+journallinker35969/slay-spire-trainer-mod,0,2026-12-08,AI Agent
+breakpoint1799/driving-simulator-script-studio,0,2026-12-08,AI Agent
+cmakecompose/raise-an-ant-script-studio,0,2026-12-08,AI Agent
+fuzzingkubectl/bitcoin-abc-sniper-pack,0,2026-12-08,AI Agent
+Nancy1752/hypnotix-pro-kit,0,2026-12-08,AI Agent
+MMRStorm/pc-control-bridge,0,2026-12-08,AI Agent
+Lylel395/god-s-eye-pro-win64,0,2026-12-08,AI Agent
+zachary5449/create-deco-mod-portable,0,2026-12-08,AI Agent
+kPotter490/astlibra-revision-trainer-config,0,2026-12-08,AI Agent
+hazelstream4040/gauntlet-sniper-suite,0,2026-12-08,AI Agent
+hawkins74/cobblefurnies-mod-config,0,2026-12-08,AI Agent
+owllambda/catia-pro-kit,0,2026-12-08,AI Agent
+TeodoroKaya7605/tiny-skies-fighter-script-mod,0,2026-12-08,AI Agent
+alexander63535/my-bus-script-pack,0,2026-12-08,AI Agent
+ZKCLJW/captcha-oneliner-makefun,0,2026-12-08,AI Agent
+ssjeje998-afk/drop-it-like-prod,0,2026-12-08,AI Agent
+xingzou0601/travel,0,2026-12-08,AI Agent
+zhoubiao188/agent-resume,0,2026-12-08,AI Agent
+vellumjunit54/gemini-studio-portable,0,2026-12-08,AI Agent
+Leonxu6/dealora,0,2026-12-08,AI Agent
+holding-one/antigravity-cleaner,0,2026-12-08,AI Agent
+envelope-coverage/draw-your-cart-script-pack,0,2026-12-08,AI Agent
+MarionSchafer59/docker-k8s-ops-mcp,0,2026-12-08,AI Agent
+GarrettEstes/3dmigoto-genshin-impact-mod-studio,0,2026-12-08,AI Agent
+mack5792/make-bubbles-pop-mod-win64,0,2026-12-08,AI Agent
+cocoaviolet239/dynamic-trees-mod-studio,0,2026-12-08,AI Agent
+dove-quiver/desperados-iii-trainer-mod,0,2026-12-08,AI Agent
+SalvatoreWalker3977/drippy-loading-screen-mod-x64,0,2026-12-08,AI Agent
+riverbed86/survive-simulator-script-win64,0,2026-12-08,AI Agent
+butterfuse/button-battles-script-win64,0,2026-12-08,AI Agent
+warderstator56161/gatekeeper-mod-x64,0,2026-12-08,AI Agent
+gopher9315/voxel-wars-auto-script-studio,0,2026-12-08,AI Agent
+boilerplate377/gecko-duo-script-kit,0,2026-12-08,AI Agent
+codexbd04/CodexBD-AI,0,2026-12-08,AI Agent
+TomLance54/near-sniper-config,0,2026-12-08,AI Agent
+awl69585/skylum-luminar-neo-pro-config,0,2026-12-08,AI Agent
+hansen7927/ue4ss-palworld-mod-portable,0,2026-12-08,AI Agent
+mockup228/fluffy-mod-config,0,2026-12-08,AI Agent
+playwright17/uniswapx-kit,0,2026-12-08,AI Agent
+NiklasDutta1178/blum-sniper-pack,0,2026-12-08,AI Agent
+rodriquez180/sd-xl-base-portable-mod,0,2026-12-08,AI Agent
+Lea6470/abiotic-factor-trainer-kit,0,2026-12-08,AI Agent
+wharf527/bombanana-mod-x64,0,2026-12-08,AI Agent
+kubectl53/another-crab-s-mod-x64,0,2026-12-08,AI Agent
+yieldkotlin86/rizomuv-virtual-spaces-pro-suite,0,2026-12-08,AI Agent
+attic76/solidcraft-pro-mod,0,2026-12-08,AI Agent
+watchtowerisland/romestead-mod-config,0,2026-12-08,AI Agent
+dijkstragateway/cryptoflouze-sniper-studio,0,2026-12-08,AI Agent
+TomasCannon580/regions-unexplored-mod-win64,0,2026-12-08,AI Agent
+haskellpromise/legion-td-2-pack,0,2026-12-08,AI Agent
+kSalas71/tacz-addon-mod-kit,0,2026-12-08,AI Agent
+hart2373/presentation-experience-script-kit,0,2026-12-08,AI Agent
+RefractHub/qwen4-abliterated,0,2026-12-08,AI Agent
+DimitrisGodfrey81/lan-world-plug-mod-portable,0,2026-12-08,AI Agent
+namespacepulsar9844/aster-sniper-suite,0,2026-12-08,AI Agent
+zainabhoward38/brain-out-trainer-studio,0,2026-12-08,AI Agent
+copsefern/virtual-audio-cable-pro-studio,0,2026-12-08,AI Agent
+prometheusmonad86872/open-loader-mod-config,0,2026-12-08,AI Agent
+Robertson68/hive-protocol-sniper-mod,0,2026-12-08,AI Agent
+lambdapuffin167/hike-eggs-script-studio,0,2026-12-08,AI Agent
+leoneaton2404/makeup-ultra-fast-mod-portable,0,2026-12-08,AI Agent
+scheduler73/lightyear-frontier-trainer-mod,0,2026-12-08,AI Agent
+cache-barley/usdd-sniper-mod,0,2026-12-08,AI Agent
+bramble-coffee/charm-undying-mod-portable,0,2026-12-08,AI Agent
+Pamela595/unit-sniper-portable,0,2026-12-08,AI Agent
+ZKCLJW/noodle-upgrade-makefun,0,2026-12-08,AI Agent
+jHaynes1690/clip-vit-b-portable,0,2026-12-08,AI Agent
+Guillermo798/rpcs3-vulkan-shader-pack-emulator-pack,0,2026-12-08,AI Agent
+Hoover948/tonkatsu-box-pro-kit,0,2026-12-08,AI Agent
+vulturesteward/start-your-blue-script-studio,0,2026-12-08,AI Agent
+shepherdgable/nusa-pro-studio,0,2026-12-08,AI Agent
+bronzeworksnipe500/hacknet-trainer-config,0,2026-12-08,AI Agent
+signal1117/mes-moog-s-mod-win64,0,2026-12-08,AI Agent
+courtyardgrebe61/avalanche-sniper-portable,0,2026-12-08,AI Agent
+jettysage873/hellbound-trainer-win64,0,2026-12-08,AI Agent
+quartzthatch/op-mainnet-sniper-portable,0,2026-12-08,AI Agent
+redis82/not-enough-recipe-mod-pack,0,2026-12-08,AI Agent
+envoynamespace4435/concat-video-editor-pro-config,0,2026-12-08,AI Agent
+lawrencegillespie90254/worst-class-ever-trainer-mod,0,2026-12-08,AI Agent
+emacs596/aws-terraform-finops-mcp,0,2026-12-08,AI Agent
+aukfishshell/snowflake-cortex-mcp,0,2026-12-08,AI Agent
+agay12/roast-cb-w3,0,2026-12-08,AI Agent
+sina2050/elias-nacht-agent,0,2026-12-08,AI Agent
+Page9362/wan-2-comfyui-portable,0,2026-12-08,AI Agent
+cocoa697/stable-diffusion-forge-portable-config,0,2026-12-08,AI Agent
+antoniobass4980/gupax-sniper-config,0,2026-12-08,AI Agent
+derrickyamada155/blender-k-cycles-pro-suite,0,2026-12-08,AI Agent
+ChristaNavisa/best-point-and-click-game-20261206-2000,0,2026-12-08,AI Agent
+hawkins74/abdal-subdomain-scanner-sniper-portable,0,2026-12-08,AI Agent
+zachsj/ai-lead-triage-agent,0,2026-12-08,AI Agent
+onyxkeystone/gakuran-script-suite,0,2026-12-08,AI Agent
+JamalChen63/capcut-pro-desktop-ai-portable-studio,0,2026-12-08,AI Agent
+kSalas71/cryptonose-sniper-mod,0,2026-12-08,AI Agent
+deandavenport16/squad-studio,0,2026-12-08,AI Agent
+AnikaTownsend55783/barotrauma-portable,0,2026-12-08,AI Agent
+changelogansible/kucoin-config,0,2026-12-08,AI Agent
+Petersen40/comforts-mod-pack,0,2026-12-08,AI Agent
+claypitteal388/in-silence-mod-config,0,2026-12-08,AI Agent
+fisher5897/draw-guess-trainer-win64,0,2026-12-08,AI Agent
+Alter2728/u-neon-autonomous-47-tabs-one-typo-a9683fde,0,2026-12-08,AI Agent
+ZKCLJW/btc-xmas-call-makefun,0,2026-12-08,AI Agent
+snapshot50/wan2-1-img-comfyui,0,2026-12-08,AI Agent
+aiyer247/sdxl-pony-illustrious-comfyui,0,2026-12-08,AI Agent
+jarvis2142/elevenlabs-voice-cloner-portable,0,2026-12-08,AI Agent
+HankHobbs73/spider-man-2-trainer-win64,0,2026-12-08,AI Agent
+cerulean-circuit/ltx-2-5-comfyui-suite,0,2026-12-08,AI Agent
+cove911/qwen-3-portable-x64,0,2026-12-08,AI Agent
+Tsukikp4666/harness-lab,0,2026-12-08,AI Agent
+akarimyers51/lucaschessr-trainer-config,0,2026-12-08,AI Agent
+jHorne81/scalablelux-mod-x64,0,2026-12-08,AI Agent
+buffermeter36321/ambient-environment-mod-config,0,2026-12-08,AI Agent
+sandbox49303/tavern-master-trainer-studio,0,2026-12-08,AI Agent
+kettleheron15/bitbank-sniper-portable,0,2026-12-08,AI Agent
+millerlighthouse/rimsort-trainer-win64,0,2026-12-08,AI Agent
+LelandGarrison90/surgeon-simulator-2-trainer-config,0,2026-12-08,AI Agent
+JasonPhoenix0311/M.I.M.I.R,0,2026-12-08,RAG
+Zayd362/sketchfab-pro-win64,0,2026-12-08,AI Agent
+LudvikHale/chainex-sniper-win64,0,2026-12-08,AI Agent
+immutabilitycheckpoint8424/smushi-come-home-mod-portable,0,2026-12-08,AI Agent
+vaughnmontoya67/betterend-mod-studio,0,2026-12-08,AI Agent
+bigomegamoss23/command-conquer-generals-trainer-config,0,2026-12-08,AI Agent
+kubectl53/outward-definitive-trainer-studio,0,2026-12-08,AI Agent
+Mcconnell25/bforartists-pro-studio,0,2026-12-08,AI Agent
+wong4256/baba-is-you-trainer-kit,0,2026-12-08,AI Agent
+jklhlil01/learn-deepseek-harness,0,2026-12-08,AI Agent
+enrique72623/throw-food-spooky-script-pack,0,2026-12-08,AI Agent
+solder310/what-if-disasters-script-kit,0,2026-12-08,AI Agent
+stoker7288/better-archeology-mod-config,0,2026-12-08,AI Agent
+ZKCLJW/bold-line-2027-makefun,0,2026-12-08,AI Agent
+estuary73/gfpgan-1-4-portable,0,2026-12-08,AI Agent
+promisedaemon51/cherry-studio-llm-portable,0,2026-12-08,AI Agent
+port2914/escape-simulator-2-trainer,0,2026-12-08,AI Agent
+andre5502/aave-kit,0,2026-12-08,AI Agent
+ytyxm123/scamcheck-agent,0,2026-12-08,RAG
+LewisWooten526/argon-script-portable,0,2026-12-08,AI Agent
+RogerMaddox29/fish-secret-animals-script-studio,0,2026-12-08,AI Agent
+junhyuk0708/ax-survey-agent,0,2026-12-08,AI Agent
+buwaneka-halpage/bear-agent,0,2026-12-08,AI Agent
+anchortls/easyminer-sniper-config,0,2026-12-08,AI Agent
+llvmnginx/papers-please-mod-studio,0,2026-12-08,AI Agent
+haproxy94/file-converter-pro-config,0,2026-12-08,AI Agent
+bazeltimeout34/crawlspace-2-mod-pack,0,2026-12-08,AI Agent
+wagoner866/traveler-s-titles-mod-config,0,2026-12-08,AI Agent
+valentinahuber/innertune-pro-mod,0,2026-12-08,AI Agent
+LaurencePark54/minecraft-bedrock-server-trainer-suite,0,2026-12-08,AI Agent
+webhooky76/cobblemon-additions-mod-suite,0,2026-12-08,AI Agent
+puffin-lagoon/vidibro-pro-win64,0,2026-12-08,AI Agent
+planecache29/scp-morph-script-mod,0,2026-12-08,AI Agent
+oauthveranda/geometry-dash-2-script-config,0,2026-12-08,AI Agent
+stewartrichard/skate-tree-script-config,0,2026-12-08,AI Agent
+saltcerulean/holocure-save-fans-trainer-kit,0,2026-12-08,AI Agent
+linkerdglacier37/explorerpatcher-windows-11-pro-pack,0,2026-12-08,AI Agent
+yngridAMatos/n8n-agente-atendimento,0,2026-12-08,AI Agent
+monsoon73/painting-vr-mod-pack,0,2026-12-08,AI Agent
+trail99/lotro-companion-trainer-pack,0,2026-12-08,AI Agent
+zigmodule/out-ore-trainer-config,0,2026-12-08,AI Agent
+makeaitwin-com/makeaitwin,0,2026-12-08,AI Agent
+LesterOkafor994/advanced-loot-info-mod-x64,0,2026-12-08,AI Agent
+dbt-quill/bubbleupnp-pro-win64,0,2026-12-08,AI Agent
+kofipierce/oh-my-god-trainer-config,0,2026-12-08,AI Agent
+aptx4869lsc/makefun-superbot-heist-warmup-01-675878,0,2026-12-08,AI Agent
+circuit837/half-sword-demo-trainer-win64,0,2026-12-08,AI Agent
+elijah3099/roulette-chat-pro-studio,0,2026-12-08,AI Agent
+kofideleon/phonk-edit-tower-script-suite,0,2026-12-08,AI Agent
+rampartkotlin32/dash-core-staging-sniper-suite,0,2026-12-08,AI Agent
+threadbitset/ltx-image-to-portable-config,0,2026-12-08,AI Agent
+scraper56/overwatch-studio,0,2026-12-08,AI Agent
+circuitcopse92/runway-gen-3-comfyui-config,0,2026-12-08,AI Agent
+darge98/Wisp,0,2026-12-08,AI Agent
+jordan4391/playwright-cdp-stealth-mcp,0,2026-12-08,AI Agent
+agay12/ship-lie-w3,0,2026-12-08,AI Agent
+ducknes/opencode-plan-manager,0,2026-12-08,AI Agent
+queuefable15/vortex-mod-kit,0,2026-12-08,AI Agent
+JudyPotter/warframe-config,0,2026-12-08,AI Agent
+ratelimit2243/rabi-ribi-trainer-pack,0,2026-12-08,AI Agent
+flagstone85/depth-trainer-suite,0,2026-12-08,AI Agent
+systemditerator/woo-x-sniper-studio,0,2026-12-08,AI Agent
+rollback8212/kukirin-life-script-studio,0,2026-12-08,AI Agent
+flagstone75702/smarter-farmers-mod-kit,0,2026-12-08,AI Agent
+queue-orbit/x-layer-sniper-config,0,2026-12-08,AI Agent
+rivet16330/privacy-inu-sniper-studio,0,2026-12-08,AI Agent
+Estes95/repurposed-structures-mod-win64,0,2026-12-08,AI Agent
+brewer6490/mafia-script-win64,0,2026-12-08,AI Agent
+umberchandler/iq-test-script-studio,0,2026-12-08,AI Agent
+pointer72/spotx-spotify-desktop-pro-portable,0,2026-12-08,AI Agent
+scaffoldlistener/20-minutes-till-mod-portable,0,2026-12-08,AI Agent
+Glenn560/voicemod-pro-v3-pro-pack,0,2026-12-08,AI Agent
+dixondickson/extension-manager-pro-pack,0,2026-12-08,AI Agent
+meadowalder3650/electron-roblox-executor-script-kit,0,2026-12-08,AI Agent
+refactorquarry70/strangercam-pro-portable,0,2026-12-08,AI Agent
+jihoonkemp/jjsploit-executor-keyless-script-config,0,2026-12-08,AI Agent
+solder548/freesm-launcher-trainer-config,0,2026-12-08,AI Agent
+closure18/mr-mix-script-studio,0,2026-12-08,AI Agent
+vimrcwebhook/spark-savings-sniper-pack,0,2026-12-08,AI Agent
+wyatthiggins17/dynamic-lights-mod-pack,0,2026-12-08,AI Agent
+bronzework90/cluttered-mod-win64,0,2026-12-08,AI Agent
+tealjam/fixed-donations-pls-script-studio,0,2026-12-08,AI Agent
+jansen383/dfdv-staked-sol-sniper-mod,0,2026-12-08,AI Agent
+sorejohn86-sketch/rubiks-cube-solver,0,2026-12-08,AI Agent
+k-bhatnagar1/india_inflation_llm_agent,0,2026-12-08,AI Agent
+postalino/Deliveroo-BDI-LLM-Agent,0,2026-12-08,AI Agent
+qq695/LLM-Agent-AttackLab,0,2026-12-08,AI Agent
+Simenlong/ai-learning-resources,0,2026-12-08,AI Agent
+liyifo/Awesome-World-Models-for-LLM-Agents,0,2026-12-08,AI Agent
+BhargaviAbbireddy/Day-16---LLM-Agents-Evaluation-AI-Security,0,2026-12-08,AI Agent
+Nishit2011/CoreWebVitals-Agents,0,2026-12-08,AI Agent
+avonar/netsan,0,2026-12-08,AI Agent
+LegenLee/rana,0,2026-12-08,AI Agent
+8liam/agent-blackbox,0,2026-12-08,AI Agent
+RavanaYogan/ravanayogan.github.io,2,2026-12-08,AI Agent
+RavanaYogan/RavanaYogan,2,2026-12-08,AI Agent
+waterranli/Block-of-Thought,0,2026-12-08,AI Agent
+dmonizer/llm-consolidated-memory,1,2026-12-08,AI Agent
+rnnhean/arxiv-agent-survey,0,2026-12-08,AI Agent
+Syerain/x-apk-viewer,0,2026-12-08,AI Agent
+MalekRihani/football-sql-agent,0,2026-12-08,AI Agent
+thanhhai107/MemCure,0,2026-12-08,AI Agent
+vasavi-ai-prog/vasavi-ai-prog,0,2026-12-08,AI Agent
+megumikatoscut/NexusRoom-LLM,0,2026-12-08,AI Agent
+Karmanya-Singh30/agentguard,0,2026-12-08,AI Agent
+pythonlessons/memtrunk,0,2026-12-08,RAG
+Yessine-messaoud/Caremind,0,2026-12-08,RAG
+FatAstronaut/honey-agents,1,2026-12-08,AI Agent
+ThiruvarankanM/ai-learning-journey,0,2026-12-08,AI Agent
+cryptoblinx/agent-builder-rules,0,2026-12-08,AI Agent
+rzhao999/credit-equity-desk,0,2026-12-08,AI Agent
+Jean-Regis-M/agentforensics,0,2026-12-08,AI Agent
+StevenGubkin/AIAF-hackathon-mutually-assured-merging,0,2026-12-08,AI Agent
+HanifMukkorrobin/alur-in,0,2026-12-08,AI Agent
+Arunteja443/skillvector,0,2026-12-08,AI Agent
+harryslimes/planet-atelier,0,2026-12-08,AI Agent
+eylul981/stock-research-assistant,0,2026-12-08,AI Agent
+marianoberton/agent-evals,0,2026-12-08,AI Agent
+gwils28/agent-flight-recorder,0,2026-12-08,AI Agent
+LeM9700/tenant-breach-bench,0,2026-12-08,AI Agent
+ef777/sizinti,0,2026-12-08,AI Agent
+noah-hayes-dev/dhakira,0,2026-12-08,AI Agent
+t5kit/task-shield,0,2026-12-08,AI Agent
+KuyooHello/adaptive-memory-harness,1,2026-12-08,AI Agent
+aakreety/ai-loan-workflow-agent,0,2026-12-08,AI Agent
+goutham0/persistent-agents,0,2026-12-08,AI Agent
+natanfeldstein/inventory-reorder-agent,0,2026-12-08,AI Agent
+namcangkua/agent-boundary-guard,0,2026-12-08,AI Agent
+achrefmessai01/hermes-redteam,0,2026-12-08,AI Agent
+team105vulcand/daily-brief-agent,0,2026-12-08,AI Agent
+rodinasayed2/job-match-agent-,0,2026-12-08,AI Agent
+mgierlach/robot-ops-copilot,0,2026-12-08,AI Agent
+r1-abdelgwad/mcp-personal-assistant,1,2026-12-08,AI Agent
+MeAkash77/ClaimsFlow-LangGraph-Claims-Triage-Agent-with-an-MCP-Tool-Server,0,2026-12-08,AI Agent
+pauloneto94/skillpath,0,2026-12-08,AI Agent
+Artem-Kornilov-pro/firebreak,0,2026-12-08,AI Agent
+yvakolov/ai-support-lab,0,2026-12-08,AI Agent
+apache315/DS-HARNESS,0,2026-12-08,AI Agent
+commandctrl/adf-honeypot,0,2026-12-08,AI Agent
+Corbin-tech/cairn,0,2026-12-08,AI Agent
+Profesor47/data-analyst-agent,0,2026-12-08,AI Agent
+looly110033-eng/hospital-mas-scheduling,0,2026-12-08,AI Agent
+sagarmj-cloud/agent-containment-lab,0,2026-12-08,AI Agent
+jersonboydmilan/secondmove,0,2026-12-08,AI Agent
+Arturski/local-llm-harness,0,2026-12-08,AI Agent
+ggustin93/llm-wiki-knowledge-base,0,2026-12-08,RAG
+LouisJoslyn/CaliPro_bundle,0,2026-12-08,AI Agent
+thebigbadwolf/works-ai-agent-showcase,0,2026-12-08,AI Agent
+camilbenameur/llm-veto-council,0,2026-12-08,AI Agent
+Harshita301g/llm-tool-agent,0,2026-12-08,AI Agent
+mrudulamadhavan/AI-Trip-Buddy,0,2026-12-08,AI Agent
+Jwrede/agent-cost-control,0,2026-12-08,AI Agent
+NovaVey/Algorithmic-Countermeasures-Toolkit,0,2026-12-08,AI Agent
+zhemingzibu-cmd/reptile-companion,0,2026-12-08,AI Agent
+Keeevini/OpenAerie,0,2026-12-08,AI Agent
+flic/node-red-contrib-agents,0,2026-12-08,AI Agent
+every1320/rf-test-agent,0,2026-12-08,AI Agent
+zcsnrgkh8c-ux/awesome-llm-power-systems,0,2026-12-08,AI Agent
+siyunke160-jpg/-,0,2026-12-08,AI Agent
+siyunke160-jpg/mediapipe-music-agent,0,2026-12-08,AI Agent
+sai2fast/zword,383,2026-12-08,AI Agent
+machina-exm/machinas-ugc-studio,66,2026-12-08,AI Agent
+georgi/dsp-for-vibecoders,71,2026-12-08,AI Agent
+dishaML/Agentic-AI-RAG,0,2026-12-08,AI Agent
+Justin-sky/experience-engine-skill,42,2026-12-08,AI Agent
+zainabreda1212-star/agentic,0,2026-12-08,AI Agent
+htlin222/ebm-agent,6,2026-12-08,AI Agent
+najamhashmi786/agentic,0,2026-12-08,AI Agent
+yelitzaaa/AgenticCommerce,0,2026-12-08,AI Agent
+Midun32/agenticAutomation,0,2026-12-08,AI Agent
+Palwinder1984/AgenticAI,0,2026-12-08,AI Agent
+DevarthRaj/AgenticDevops,0,2026-12-08,AI Agent
+sid45shivam/agenticprojectVn,0,2026-12-08,AI Agent
+Oumaimaumai/AgenticAI,0,2026-12-08,AI Agent
+sairaghukiran14/AgenticPravah,0,2026-12-08,AI Agent
+Krishnansh-Kothiwal/AgenticRAG,0,2026-12-08,RAG
+Aditii441/AgenticAi,0,2026-12-08,AI Agent
+EkanshSaraswat/AgenticCRMFrontend,0,2026-12-08,AI Agent
+gowthamtadi/AgenticAI,0,2026-12-08,AI Agent
+meuklight/AgenticFramework,0,2026-12-08,AI Agent
+vinishenugula-bit/AgenticAI,0,2026-12-08,AI Agent
+SwapnilDutkar/AgenticAILearning,0,2026-12-08,AI Agent
+npgtb/AgenticPainting,0,2026-12-08,AI Agent
+AgenticWires/AgenticWires,0,2026-12-08,AI Agent
+tushar-atwork/AgenticAI-javascript,0,2026-12-08,AI Agent
+sashwot/AgenticHelpDesk,0,2026-12-08,AI Agent
+26mba082/QMII_AgenticAI,0,2026-12-08,AI Agent
+Deltares-research/AgenticPipingRoundtable,0,2026-12-08,AI Agent
+VaijanathSawrate/GenAI-AgenticAI,0,2026-12-08,AI Agent
+nacmonad/AgenticMemoryBenchmarkLab,0,2026-12-08,AI Agent
+Carnation29/QM2_agenticAI,0,2026-12-08,AI Agent
+vinnuvinutha850/Agentic-,0,2026-12-08,AI Agent
+PraneethaSai-19/AgenticAI-course-week1,0,2026-12-08,AI Agent
+sankarayinala/TraditionalRAG-vs-AgenticRAG,0,2026-12-08,RAG
+231708-stack/231708-AgenticAI_Lab11,0,2026-12-08,AI Agent
+krishtheeba/AgenticAi-7Dec2026,0,2026-12-08,AI Agent
+embeddedci-com/pcb-router,17,2026-12-08,AI Agent
+iamsrthk/agenticoffice,0,2026-12-08,AI Agent
+Mojeed-1/Agentical,0,2026-12-08,AI Agent
+RKashanok/agenticaidemo,0,2026-12-08,AI Agent
+egoist/gostash,42,2026-12-08,AI Agent
+AndresSantosSanabria/Bot_agentico,0,2026-12-08,AI Agent
+info-gallary/agentic-firmware,0,2026-12-08,AI Agent
+dominicstow-areteus/agenticworx-sitecms,0,2026-12-08,AI Agent
+kirtydash/agentic-soc,0,2026-12-08,AI Agent
+dmagalw/agentic-sdf,0,2026-12-08,AI Agent
+AnantaWijaya14/Agentic_ai,0,2026-12-08,AI Agent
+agentic-sxp/agentic-sxp,0,2026-12-08,AI Agent
+KendalSalazar/patrones-agenticos,0,2026-12-08,AI Agent
+branchbee/agentic_rag,0,2026-12-08,RAG
+adityarajput1628/agentic-chatbot,0,2026-12-08,AI Agent
+21centrystoryteller-cyber/agentic-navigation,0,2026-12-08,AI Agent
+AlksGit/agentic_dev,0,2026-12-08,AI Agent
+haitham72/agentic-assisstance,0,2026-12-08,AI Agent
+suna-kabo/agentic-starter,0,2026-12-08,AI Agent
+nyilasboglarka/agentic-workflow,0,2026-12-08,AI Agent
+gianluca-schwekendiek/agentic-workspaces-,0,2026-12-08,AI Agent
+Rohitdobliyal24/Agentic_RAG,0,2026-12-08,RAG
+SyDRoX/agentic-conclave,0,2026-12-08,AI Agent
+correriadev/agentic-workbench,0,2026-12-08,AI Agent
+Aegon87/Agentic_Harness,0,2026-12-08,AI Agent
+andrey-agenthos/agentic-accounting,0,2026-12-08,AI Agent
+fugashy/agentic_loop,0,2026-12-08,AI Agent
+keluoluo-ha/agentic-support,0,2026-12-08,AI Agent
+Bharath7842/agentic-dast,0,2026-12-08,AI Agent
+pyduan/agentic-government,1,2026-12-08,AI Agent
+mcrimi/agentic-commons,1,2026-12-08,AI Agent
+dominicstow-areteus/agenticworx-cms,0,2026-12-08,AI Agent
+Shahjesj/agentic-trading,0,2026-12-08,AI Agent
+thabet-noob/agentic-llm,0,2026-12-08,AI Agent
+mauro-afa/agentic-workflow,0,2026-12-08,AI Agent
+shineseok/Agentic-Engineering,0,2026-12-08,AI Agent
+REMAREMA6/agentic-frameworks,0,2026-12-08,AI Agent
+faztest/tailscout-agentic,0,2026-12-08,AI Agent
+eun-ice2/agentic-template,0,2026-12-08,AI Agent
+Shreya9996/agentic-terminal,1,2026-12-08,AI Agent
+0xchainsentinel/agentic-workflow,1,2026-12-08,AI Agent
+23brewert/agentic-launchpad,0,2026-12-08,AI Agent
+ManMohan2210/agentic_langgraphupated,0,2026-12-08,AI Agent
+rounakdey2003/Agentic-OS,0,2026-12-08,AI Agent
+2389400626lh-ops/rentsplit-agentic,0,2026-12-08,AI Agent
+grwfarmer/Agentic-MCP,0,2026-12-08,AI Agent
+itssamuelrowe/agentic-workshop,0,2026-12-08,AI Agent
+sa8929094-lang/agentico-web,0,2026-12-08,AI Agent
+Debayush-Sutradhar/Agentic_Wars,0,2026-12-08,AI Agent
+ISatoruK/agentic-engineer,0,2026-12-08,AI Agent
+Kaushal25134/Agentic-AI,0,2026-12-08,AI Agent
+HadrienT/agenticenv-agent,0,2026-12-08,AI Agent
+ShankerXX/Agentic_os,0,2026-12-08,AI Agent
+robert-lieck/agentic-workflows,0,2026-12-08,AI Agent
+SahnounM91/GC-Agentic,0,2026-12-08,AI Agent
+mhdriyascp/agentic-chatbot,0,2026-12-08,AI Agent
+dimatxt01/agentic-tooling,0,2026-12-08,AI Agent
+Arefinofficial/agentic-universe,0,2026-12-08,AI Agent
+iyidgnaw/agentic-canvas,0,2026-12-08,AI Agent
+kavithakavitha98564-spec/Agentic-AI,0,2026-12-08,AI Agent
+AskarovNurmuhammad/carerelay-agentic,0,2026-12-08,AI Agent
+sundvn/agentic-governance,0,2026-12-08,AI Agent
+anup1994/Agentic-Chatbot,0,2026-12-08,AI Agent
+olexamatej/agentic-knowhow,0,2026-12-08,AI Agent
+DavidZeir/Agentic-Work,0,2026-12-08,AI Agent
+borangundogan/axiom-agentic,0,2026-12-08,AI Agent
+ivanKrosh/agentic-workflow,0,2026-12-08,AI Agent
+michellbrito/agentic-engineering,0,2026-12-08,AI Agent
+Vivek-hash07/agentic_chatbot,0,2026-12-08,AI Agent
+shravanithukrul/Agentic-AI-,0,2026-12-08,AI Agent
+qnope/MetaAgentic,0,2026-12-08,AI Agent
+vlrnsnk/agentic-ses,0,2026-12-08,AI Agent
+raulperisfolguera/agentic-engineer,0,2026-12-08,AI Agent
+rcanalescoder/conocimiento-agentico,0,2026-12-08,AI Agent
+allyjunio/agentic-sdlc,0,2026-12-08,AI Agent
+RaulCE22/agentic-template,0,2026-12-08,AI Agent
+api-evangelist/agentic-labs,0,2026-12-08,AI Agent
+jiya1928/agentic-sd,0,2026-12-08,AI Agent
+muhammadMaaz221/Agentic-Ai,0,2026-12-08,AI Agent
+Aleksandra-Musial-NTT/agentic-repo,0,2026-12-08,AI Agent
+lxsmnsyc/solid-skills,7,2026-12-08,AI Agent
+Vinayrajnehra/agentic-engineering-platform,0,2026-12-08,AI Agent
+intonebaby857/open-agentic-web,0,2026-12-08,AI Agent
+SanjeedahSiraj/agentic-math-tutor,0,2026-12-08,AI Agent
+PelsGit/azure-agentic-ops,0,2026-12-08,AI Agent
+Development-gomo/Agentic-SME-Caspeco,0,2026-12-08,AI Agent
+AlessioGesuelliUnicam/agentic-dobot-twin,0,2026-12-08,AI Agent
+elie-hallermeier/agentic-war-simulation,0,2026-12-08,AI Agent
+065025-DA/sensor-agentic-workflow,0,2026-12-08,AI Agent
+ali-abofouda/agentic-systems-lab,0,2026-12-08,AI Agent
+iamgpanthony70/agentic_ai_project,0,2026-12-08,AI Agent
+sachin-prog/Agentic-Ai-Devops,0,2026-12-08,AI Agent
+DavidZeir/Trabajo-Agentico-Integrado,0,2026-12-08,AI Agent
+pardeeppatel/agentic-seo-skill,0,2026-12-08,AI Agent
+pancake0003/agentic-rl-dashboard,0,2026-12-08,AI Agent
+saruizn/agentic-household-mcp,0,2026-12-08,AI Agent
+waqarahmad29042004/Medical-Agentic-Chatbot,0,2026-12-08,AI Agent
+moatasemmohamed656/kbai-agentic-rag,0,2026-12-08,RAG
+mansur1634/agentic-qa-swarm,0,2026-12-08,AI Agent
+ThilakVikram/AdvancedAgenticAi,0,2026-12-08,AI Agent
+EQuantumCH/ZHAW-AGENTIC-AI,0,2026-12-08,AI Agent
+GeraldPinkney/agentic-python-template,0,2026-12-08,AI Agent
+joshiseema018-cell/Agentic-AI-projects,0,2026-12-08,AI Agent
+emmanguyen102/law-agentic-rag,0,2026-12-08,RAG
+AnshulRoy28/morph-agentic-web,0,2026-12-08,AI Agent
+S-Huzaifa-Ali/Agentic-AI-Project,0,2026-12-08,AI Agent
+TheEduardoConde/agentic-pm-tools,0,2026-12-08,AI Agent
+hackathon-black-dog-51/01_Agentic_SDLC,0,2026-12-08,AI Agent
+manutej/agentic-test-harness,0,2026-12-08,AI Agent
+tangxuanheng/trading-agentic-assistant,0,2026-12-08,AI Agent
+bhanuprakash-321/resolveai-agentic-commerce,0,2026-12-08,Speculative Model
+aadhaarshrimali-svg/QM-Agentic-AI,0,2026-12-08,AI Agent
+EurekaKK/agentic-rl-math,0,2026-12-08,AI Agent
+jboquera/agentic-engineer-flowsync,0,2026-12-08,AI Agent
+Taeganirving/9-agentic-roles,0,2026-12-08,AI Agent
+AILabs-official/agentic-os-999,0,2026-12-08,AI Agent
+Nagorik-Utsho/Mobile-Agentic-QA-,0,2026-12-08,AI Agent
+Jeensha/Agentic-AI-Journey,0,2026-12-08,AI Agent
+EkanshSaraswat/agentic_fastapiBackend-,1,2026-12-08,AI Agent
+SaptarshiSarkar12/nebius-agentic-ai,0,2026-12-08,AI Agent
+Shivanim042003/agentic-bo-replication,0,2026-12-08,AI Agent
+Reality-Reimagined/agentic-ai-recruiter,0,2026-12-08,AI Agent
+Scarlet1987/agentic-first-setup,0,2026-12-08,AI Agent
+Naoi8/agentic_csv_poc,0,2026-12-08,AI Agent
+SickProdigy/agentic-testing-selfhosted,0,2026-12-08,AI Agent
+chakrabartic/Agentic_Spec_Kit,0,2026-12-08,AI Agent
+jai0812/agentic-research-ai,0,2026-12-08,AI Agent
+yuva-vichu/agentic-ai-mastery,0,2026-12-08,AI Agent
+satish812/agentic-code-reviewer,0,2026-12-08,AI Agent
+luan92it-prog/ba-agentic-roadmap,0,2026-12-08,AI Agent
+BroClements/CrulyAgenticPlaybook,0,2026-12-08,AI Agent
+umar-consult/secure-agentic-platform,0,2026-12-08,AI Agent
+SAEEDFN23/ai_agentic_system,0,2026-12-08,AI Agent
+codesocket/agentic-ai-quiz,0,2026-12-08,AI Agent
+weiwei-alvin/Open-Agentic-Web,0,2026-12-08,AI Agent
+kyleel2249/agentics-jpsigma-ai,0,2026-12-08,AI Agent
+mithra009/agentic-ai-handbook,0,2026-12-08,AI Agent
+shameee09/Agentic-AI-automation,0,2026-12-08,AI Agent
+trimurtikumar/Agentic-Blog-Generation,0,2026-12-08,AI Agent
+HadiMahihenni/agentic-day-starter,0,2026-12-08,AI Agent
+lucasbernalinvest-cyber/agentic-inbox-1,0,2026-12-08,AI Agent
+Racem-H-coder/afi-agentic_public,0,2026-12-08,RAG
+nameeraf/agentic-project-03,0,2026-12-08,AI Agent
+sravani-2026/Agentic-Maritime-Brokerage,0,2026-12-08,AI Agent
+umang005-crypto/Agentic-RAG-realtime,0,2026-12-08,RAG
+GharbiBehij/Agentic-kit-setup,0,2026-12-08,AI Agent
+bhimashankarkumbar/agentic-rag-docs,0,2026-12-08,RAG
+nobu-13/agentic-dev-pulse,0,2026-12-08,AI Agent
+akashtalole/The-Agentic-Expedition,0,2026-12-08,AI Agent
+noodlestack/agentic-web-civicrelief,0,2026-12-08,AI Agent
+Dirpyth/agentic-attack-detections,0,2026-12-08,AI Agent
+hacetinay/playwright-agentic-api,0,2026-12-08,AI Agent
+vijaychaudhari88/agentic-coding-workflow,0,2026-12-08,AI Agent
+fc-sanket/SubdomainEnumeration_agentic,0,2026-12-08,AI Agent
+Amnaa-Zahidd-30/agentic_AI_project,0,2026-12-08,AI Agent
+davinsonpoveda/agentic-rag-gemini,0,2026-12-08,RAG
+meetak88/agentic-sdlc-orchestrator,0,2026-12-08,AI Agent
+Ace68/Paseo-agentic-harness,1,2026-12-08,AI Agent
+juxhinshehu/agentic-travel-planner,0,2026-12-08,AI Agent
+065010-AmanMalhi/turbofan-agentic-rul,0,2026-12-08,AI Agent
+murakandishruthi1921-lgtm/Agentic-AI-Automation,0,2026-12-08,AI Agent
+vcerchez/agentic-architectures-lab,0,2026-12-08,AI Agent
+manass10/DADA4-agentic,0,2026-12-08,AI Agent
+jananikannank2004-debug/Agentic-Software-Factory,0,2026-12-08,AI Agent
+danyuhao/agentic-cae-platform,0,2026-12-08,AI Agent
+Akash5993/agentic-test-env,0,2026-12-08,AI Agent
+aliaagamall/agentic-ai-playbook,0,2026-12-08,AI Agent
+mdasif114/agentic-data-orchestrator,0,2026-12-08,AI Agent
+Prapti-Thombre/BLOG_AGENTIC_AI,0,2026-12-08,AI Agent
+Dawood-Z-AI-999/agentic-ai-roadmap,0,2026-12-08,AI Agent
+keshavsinghal21/NAGP-AGENTIC-AI,0,2026-12-08,AI Agent
+TwiceFear/agentic-test-framework,0,2026-12-08,AI Agent
+ramasakamuri9/agentic-ai-lab,0,2026-12-08,AI Agent
+Hridayesh68/agentic-lore-rag,0,2026-12-08,AI Agent
+oCHRISo/agentic-ai-pipeline,0,2026-12-08,AI Agent
+palasgaonkar-vishal/ai-agentic-training,0,2026-12-08,AI Agent
+SoeSanWaing/agentic-chess-nvidia,0,2026-12-08,AI Agent
+Lyndseydj1808/Agentic-Engineering-Project,0,2026-12-08,AI Agent
+utokyomedlee-lab/agentic-intelligence-engine,0,2026-12-08,AI Agent
+syedhamzakatif/smit-agentic-ai,0,2026-12-08,AI Agent
+RuthiKode/nexlevr-agentic-ai,0,2026-12-08,AI Agent
+OpenAgenticFramework/OpenAgenticFramework,0,2026-12-08,AI Agent
+nikilesh477-byte/Financial-Agentic-AI,0,2026-12-08,AI Agent
+willianDotNet/agentic-commerce-mcp,0,2026-12-08,AI Agent
+ekta182/agenticai-nagp-assignment,0,2026-12-08,AI Agent
+rodrigopazTech/curso-arquitectura-agentica,0,2026-12-08,AI Agent
+yevgenylevin/agentic-software-verification,0,2026-12-08,AI Agent
+mirromira-web/agentic-dev-pipeline,0,2026-12-08,AI Agent
+goyalsushant/nagp-agentic-ai,0,2026-12-08,AI Agent
+ayo163/medical_agentic_ai,0,2026-12-08,AI Agent
+fikarchamiiiim/AI-Agentic-Toolkit,0,2026-12-08,AI Agent
+mrafidamin/adk-agentic-workflows,0,2026-12-08,AI Agent
+Partha-x-dev/relay-agentic-coordinator,0,2026-12-08,AI Agent
+Nishitha-E/langgraph-agentic-researcher,0,2026-12-08,AI Agent
+marwan602/Marwan_Agentic_Assistant,0,2026-12-08,AI Agent
+Skills4-IT/agentic-software-factory,0,2026-12-08,AI Agent
+jaibencata/agentic-harness-dojo,1,2026-12-08,AI Agent
+jleonelf/Proyecto_Patrones_Agenticos,0,2026-12-08,AI Agent
+MATBckh22/awesome-agentic-robotics,1,2026-12-08,AI Agent
+luisavzlamrls/agentic-engineering-program,0,2026-12-08,AI Agent
+26mba354-tech/QMII-Agentic-AI,0,2026-12-08,AI Agent
+andreshitadata-max/agentic-data-platform,0,2026-12-08,AI Agent
+emomon23/tonka-agentic-system,0,2026-12-08,AI Agent
+chetanmbulla/Agentic_Fraud_Detection,0,2026-12-08,AI Agent
+banksythequantLab/agentic-web-guards,0,2026-12-08,AI Agent
+NeilBaranwal9/sentinel-agentic-sre,0,2026-12-08,AI Agent
+jrojas7/playwright-agentic-ai,0,2026-12-08,AI Agent
+fadi-labs/agentic-investment-research,0,2026-12-08,AI Agent
+odere-pro/agentic-dev-kit,0,2026-12-08,AI Agent
+R0hithReddyG/agentic-software-tester,0,2026-12-08,AI Agent
+EyosafetAlem767655/agentic_workflow_slack,0,2026-12-08,AI Agent
+MissaouiYassine1/agentic-test-system,0,2026-12-08,AI Agent
+briantrivo/voltharbor-agentic-hub,0,2026-12-08,AI Agent
+kamalxyfer/agentic-ai-academy,0,2026-12-08,AI Agent
+roshini-113/Agentic_ai_challenge,0,2026-12-08,AI Agent
+Farnas-Utsho/Agentic-Mobile-QA-,0,2026-12-08,AI Agent
+Theobala/nvidia-agentic-cloudops,0,2026-12-08,AI Agent
+NikLuy/Agentic_AI_Demo,0,2026-12-08,AI Agent
+muthrama/agentic-testing-workshop,0,2026-12-08,AI Agent
+agenticgrandchallenges/agenticgrandchallenges.github.io,0,2026-12-08,AI Agent
+itskunalkumar/Agentic-AI-Langgraph,0,2026-12-08,AI Agent
+nithish8291/agentic-dashboard-frontend,0,2026-12-08,AI Agent
+MurtuzaShaikh26/agentic-pde-discovery,0,2026-12-08,AI Agent
+paragee-work/agentic-merchandising-platform,0,2026-12-08,AI Agent
+axiiom-ru/agents,6,2026-12-08,AI Agent
+231742-ops/Agentic-AI-Lab-11,0,2026-12-08,AI Agent
+shwetagajbhiye/rpa-to-agentic-ai,0,2026-12-08,AI Agent
+sismonpattnaik-lab/QM2_Agentic_AI,0,2026-12-08,AI Agent
+26mba319-afk/QM-2-Agentic-AI,0,2026-12-08,AI Agent
+Ashut1987/agentic-rag-platform-power,0,2026-12-08,RAG
+toewailin/antigravity-agentic-engineering-guide,0,2026-12-08,AI Agent
+lunhui1124500398/pku-agentic-lit-skills,0,2026-12-08,AI Agent
+sirgary82/secure-agentic-sdlc-publication,0,2026-12-08,AI Agent
+prabhkar-nayk/Agentic_AI_Invoice_Auditor,0,2026-12-08,AI Agent
+avira1987/agentic-ai-bootcamp-notes,0,2026-12-08,AI Agent
+WiktorHawrylik/agentic-adaptive-task-execution,0,2026-12-08,AI Agent
+Nishchala05/google-arcade-agentic-ai,0,2026-12-08,AI Agent
+allandecastro/ppfs-agentic-engineering-vela,0,2026-12-08,AI Agent
+xyzQ2/fixed-income-agentic-os,0,2026-12-08,AI Agent
+Sirasab-Horatti/MediMind-Agentic-ai,0,2026-12-08,AI Agent
+shreya255/agentic-ai-sql-generator,0,2026-12-08,AI Agent
+Mahesh7741/agentic-ai-software-engineer,0,2026-12-08,AI Agent
+JJJ-S-s/ssh-ops-agentic-copilot,1,2026-12-08,AI Agent
+avanrajput/QM-II-Agentic-AI,0,2026-12-08,AI Agent
+Vanshika-0906/qm-2-agentic-ai,0,2026-12-08,AI Agent
+Turbo-Kill/QM2-Agentic-AI,0,2026-12-08,AI Agent
+Wahyuff81/open-agentic-web-challenge,0,2026-12-08,AI Agent
+nguyenhuuthang1206-byte/solana-depin-pulse-agentic,0,2026-12-08,AI Agent
+helloaaronkim/agentic-enterprise-course-prep,0,2026-12-08,AI Agent
+alexdolbun/agentic-swarm-orchestra-conductor,0,2026-12-08,AI Agent
+cs114062108/Agentic-AI-Final-Project,0,2026-12-08,AI Agent
+ajitnatu/ccp_agentic_v2,0,2026-12-08,AI Agent
+Somya81/Agentic-FacilityOps-AI,0,2026-12-08,AI Agent
+878785/Agentic_ai_mini_project,0,2026-12-08,AI Agent
+KiranJITdesign/basics-of-Agentic-ai,0,2026-12-08,AI Agent
+Drishtijha/Agentic_ai_mini_project,0,2026-12-08,AI Agent
+firstanswerhq/first-answer-agentic-web,0,2026-12-08,AI Agent
+rdv-gits/agentic-seo-skills-dataforseo,0,2026-12-08,AI Agent
+sukrit2002/QM-2-Agentic-AI,0,2026-12-08,AI Agent
+girrajbairagi12-lang/QM2-Agentic-AI,0,2026-12-08,AI Agent
+mohsinrazan95-creator/agentic-ai-90days,0,2026-12-08,AI Agent
+milindmayur/QM2_Agentic-AI,0,2026-12-08,AI Agent
+PranavSDevan/agentic-data-ops-microapp,0,2026-12-08,AI Agent
+iamashraf/agentic-rag-with-langgraph,0,2026-12-08,RAG
+Anuragsharma5463/Agentic-Rag-Project1,0,2026-12-08,RAG
+kurvashashanth/Agentic-AI-Resume-Evaluator,0,2026-12-08,AI Agent
+kurvashashanth/Agentic-AI-Resume-Evaluator-,0,2026-12-08,AI Agent
+aryanvector/corporate-decoder-agentic-rag,0,2026-12-08,RAG
+willianDotNet/python-agentic-store-operations,0,2026-12-08,AI Agent
+eric8810/agentic-components-theme-design,1,2026-12-08,AI Agent
+madhavsreekumar999-ops/QM-II-Agentic-AI,0,2026-12-08,AI Agent
+satishpaidikondala/Agentic-AI-Lead-Automation,0,2026-12-08,AI Agent
+rahul21chavan/agentic-text2sql,0,2026-12-08,AI Agent
+NaveedShk/MiniCode-Agentic-AI,0,2026-12-08,AI Agent
+ChiChidong/clauseguard-open-agentic-web,0,2026-12-08,AI Agent
+AhsanCS64/LangGraph-Agentic-AI,0,2026-12-08,AI Agent
+lunhui1124500398/pku-agentic-citation-trace,0,2026-12-08,AI Agent
+Ramakrishnachepuri/enterprise-agentic-ai-assistant,0,2026-12-08,AI Agent
+abdul-rehman-amer-baig/usecase-agentic-api-testing,0,2026-12-08,AI Agent
+Gopalkholade/Agentic-Career-Resume-Intelligence,0,2026-12-08,RAG
+saikrishna-dev02/multi-pdf-agentic-rag,0,2026-12-08,RAG
+a-aky/agentic-ai-learning-journey,0,2026-12-08,AI Agent
+plmeena/agentic-ai-enterprise-platform,0,2026-12-08,AI Agent
+shresth2001/QM2-Agentic-AI,0,2026-12-08,AI Agent
+0910shashank/qm2-agentic-ai,0,2026-12-08,AI Agent
+JaiswalAtharv/mission-09-agentic-rag,0,2026-12-08,RAG
+AlexanderMoerseburg/agentic-ai-sandbox-tests,0,2026-12-08,AI Agent
+NavanYatavelli/SmartConversionAgenticAI,0,2026-12-08,AI Agent
+Rominajahangiri/agentic-rag-document-assistant,0,2026-12-08,RAG
+TyagiAnubhav1/QM-2-Agentic-AI,0,2026-12-08,AI Agent
+Milica483/agentic-sdlc-milica-damnjanovic,0,2026-12-08,AI Agent
+nicopg-developer/open-agentic-platform-blueprint.,0,2026-12-08,AI Agent
+as18757/Agentic_Learning_Equities_Explainer,0,2026-12-08,AI Agent
+DuncanDoyle/agentic-engineering-program-skill,0,2026-12-08,AI Agent
+ankit-sf/Workshop-on-Agentic-AI,0,2026-12-08,AI Agent
+tcyxox/agentic-eval-redteam-cases,0,2026-12-08,AI Agent
+HonPo01/projet_02-agentic-springboot,0,2026-12-08,AI Agent
+manaskumre20-mk/QM2-Agentic-AI,0,2026-12-08,AI Agent
+Oft3r/agentic-trading-desk-mcp,0,2026-12-08,AI Agent
+rennzoayalaNtt/ocr_rag_agentic_system,0,2026-12-08,AI Agent
+26mba069/QM-2-Agentic-AI,0,2026-12-08,AI Agent
+nimeth02/Agentic-Circuit-design-RAG,0,2026-12-08,AI Agent
+jg09jangra-ui/QM2agentic-AI,0,2026-12-08,AI Agent
+nithyarjs/Agentic-AI-assignment-2,0,2026-12-08,AI Agent
+ncthanhcs/triageweb-open-agentic-web,0,2026-12-08,AI Agent
+satyyyy/QM-2-Agentic-AI,0,2026-12-08,AI Agent
+bradcstevens/copilot-agentic-mesh-demo,0,2026-12-08,AI Agent
+SRINIVASTA/pharma-regulated-agentic-rag,0,2026-12-08,RAG
+Chathuka-Pehesara/veyra-agentic-strategy-game,0,2026-12-08,AI Agent
+Soumil-2007/azure-agentic-rag-copilot,0,2026-12-08,RAG
+prabhat-123/agentic_accelerator_project_demo,0,2026-12-08,AI Agent
+Mahesh7741/enterprise-agentic-ai-platform,0,2026-12-08,AI Agent
+deepanshi16856/agentic-rag-knowledge-assistant,0,2026-12-08,RAG
+Abhijeet31-Singh/QM-II-agentic-19,0,2026-12-08,AI Agent
+lolopodcast/NTUT-Agentic-AI-Workshop,0,2026-12-08,AI Agent
+satyamgits/Qm-2-Agentic-Ai,0,2026-12-08,AI Agent
+bhagath23/durable-agentic-customer-support,0,2026-12-08,AI Agent
+tatwan/working-with-agentic-ai,0,2026-12-08,AI Agent
+loalmi/Basic_and_Agentic_RAG,0,2026-12-08,RAG
+NataliaBezhenar/agentic-development-with-claude,0,2026-12-08,AI Agent
+aniket-devop/agentic-ai-learning-journey,0,2026-12-08,AI Agent
+renjith-r02/agentic-arch-ai-ce,0,2026-12-08,AI Agent
+ecomphenrick/agentic-payments-x402,0,2026-12-08,AI Agent
+194-pranjal/QM2-Agentic-AI,0,2026-12-08,AI Agent
+siddhu5463/Healthcare-Agentic-AI-Platform,0,2026-12-08,AI Agent
+AmanSanwal/Agentic-LLM-Support-System,0,2026-12-08,AI Agent
+AvinashBellapu/QM2-Agentic-AI,0,2026-12-08,AI Agent
+shahwaz-55/agentic-ai-research-assistant,0,2026-12-08,AI Agent
+MananDudhwala/IT-Support-Agentic-RAG,0,2026-12-08,RAG
+MohamedAymanDev/Milestone2-Agentic-Systems,0,2026-12-08,AI Agent
+astoncoq/agentic-bill-review-web,0,2026-12-08,AI Agent
+GPT-Laboratory/Agentic-Based-Thematic-Analysis,0,2026-12-08,AI Agent
+nicopg-developer/open-agentic-platform-blueprint,0,2026-12-08,AI Agent
+chandrabhanuiimr/QM-2-Agentic-AI,0,2026-12-08,AI Agent
+Rashmi-392001/QM-2-Agentic-AI,0,2026-12-08,AI Agent
+shahran-alve/Security-of-Agentic-AI-Systems,0,2026-12-08,AI Agent
+jmatheusacosta/fellowship-x402-agentic-payments,0,2026-12-08,AI Agent
+KamalJoshiDev/Agentic_WorkSpace_SaaS,0,2026-12-08,AI Agent
+rma254-byte/wu2021-brca-agentic-project,0,2026-12-08,AI Agent
+ilya-kkk/agentic-manipulation-policies-rc10,0,2026-12-08,AI Agent
+pawannanduri/enterprise-it-support-agentic-ai,0,2026-12-08,AI Agent
+SyedMZainAI/agentic-n8n-workflows,0,2026-12-08,AI Agent
+vjmadrid/workspace-bootcamp-lidr-agentic-engineer,0,2026-12-08,AI Agent
+AmulyaDudam/Agentic-AI---Web-Calculator-Agent,0,2026-12-08,AI Agent
+Roshniba/Agentic-Food-Discovery-and-Ranking,0,2026-12-08,AI Agent
+doliekaur/Snowflake_CFO_Demo_Agentic_AI,0,2026-12-08,AI Agent
+Phil237/erp-agentic-ai-thesis-public,0,2026-12-08,AI Agent
+JoseMurc/ada-09-agentic-code-review,0,2026-12-08,AI Agent
+TabibitoDK/Agentic-Social-Media-Content-System,0,2026-12-08,AI Agent
+26mba117Harshal/qm2-agentic-ai2,0,2026-12-08,AI Agent
+gianviva73/AI-Trends-2026-Era-Agentica,0,2026-12-08,AI Agent
+Varshapatel06/Agentic-AI-in-Quantum-Computing,0,2026-12-08,AI Agent
+AnandDevasath/Enterprise-Multimodal-RAG-Agentic-Engine-,1,2026-12-08,AI Agent
+abahirat1203/agentic-power-bi-reports-assistant,0,2026-12-08,AI Agent
+ManavBhansali/Agentic_Multi-Document_RAG_Assistant,0,2026-12-08,AI Agent
+BSTK/agentic-design-patterns-hands-on,0,2026-12-08,AI Agent
+datarootsio/agentic-ai-academy-paris-2026,0,2026-12-08,AI Agent
+nhanle1992/agentic-ai-last-mile-delivery,0,2026-12-08,AI Agent
+NaibaSree/Build-Agentic-AI-using-Python,0,2026-12-08,AI Agent
+shagunmehta10/multi-agentic-crop-disease-framework,0,2026-12-08,AI Agent
+syedhamzakatif/smit-agentic-ai-batch-06,0,2026-12-08,AI Agent
+aymen0770/agentic-data-scientist-v2,0,2026-12-08,AI Agent
+MuthareddyMadhukar/Agentic-AI-Lead-Automation-Project,0,2026-12-08,AI Agent
+sanjaykb1998/Agentic-Chatbot-using-LangGraph,0,2026-12-08,AI Agent
+sirugudipraveen3637/enterprise-it-support-agentic-ai,0,2026-12-08,AI Agent
+asermax/interview-agentic-task-finance-tracker,0,2026-12-08,AI Agent
+Sakshi0057/Agentic_AI-ai-data-detective-,0,2026-12-08,AI Agent
+prasannashettar47-lab/multi-db-agentic-sql-workspace,0,2026-12-08,AI Agent
+script-repo/ntnx-agentic-swe-workshop-2026,0,2026-12-08,AI Agent
+LIDR-academy-temp/agentic-engineer-flowsync-ae-202612,0,2026-12-08,AI Agent
+saahu2005/Agentic-Insurance-Document-Intelligence-System,0,2026-12-08,AI Agent
+Luban-Agents/Luban,5,2026-12-08,AI Agent
+ShahrukhVasaya/GGS662-Agentic-GeoAI-Project,0,2026-12-08,AI Agent
+Shuva88/qm-2-2026-agentic-ai-public,0,2026-12-08,AI Agent
+Sarthak752008/Enterprise-IT-Support-Agentic-RAG-Copilot,0,2026-12-08,RAG
+hass-nation/agentic-rag-and-automated-eval-sys,0,2026-12-08,RAG
+Peter-Eshak-Abdo/Medical-and-Pharmacology-Agentic-RAG-System,0,2026-12-08,RAG
+ahsanulhaqey-arch/Agentic-AI-Assignment-1-IFRS-18,0,2026-12-08,AI Agent
+noejunior299/agentic-workflows-that-read-the-room,0,2026-12-08,AI Agent
+DIGVIJAYGOWDA/Enterprise-IT-Support-Agentic-RAG-Copilot,1,2026-12-08,RAG
+kunalkathore/Building-EduReach-Agentic-College-Chatbot,0,2026-12-08,AI Agent
+venkatapallampati/M1---Agentic-AI-Coding-Assistants,0,2026-12-08,AI Agent
+j2eeexpert2015/agentic-debugging-java-claude-intellij-demos,0,2026-12-08,AI Agent
+nikhilshah85/building_agentic_ai_orcl_dec26,0,2026-12-08,AI Agent
+bilgili20/agentic-ai-assignment3-rl-agent,0,2026-12-08,AI Agent
+tonydail/skills-agentic-workflows-that-read-the-room,0,2026-12-08,AI Agent
+rafeaaron/skills-agentic-workflows-that-read-the-room,0,2026-12-08,AI Agent
+usmanali804/Agentic-AI-Cybersecurity-Intelligence-Incident-Response-Platform,0,2026-12-08,AI Agent
+diondohmen/skills-agentic-workflows-that-read-the-room,0,2026-12-08,AI Agent
+xavierxmorris/ghcp-demo-22-agentic-sdlc-control-tower,0,2026-12-08,AI Agent
+bilalgoktas/skills-agentic-workflows-that-read-the-room,0,2026-12-08,AI Agent
+devinleighsmith/skills-agentic-workflows-that-read-the-room,0,2026-12-08,AI Agent
+sumit-salunke/skills-agentic-workflows-that-read-the-room,0,2026-12-08,AI Agent
+stephankn/skills-agentic-workflows-that-read-the-room,0,2026-12-08,AI Agent
+harshureddy51/skills-agentic-workflows-that-read-the-room,0,2026-12-08,AI Agent
+Archana-M-11/IntellliHire-Agentic-AI-Based-Interview-Automation,0,2026-12-08,AI Agent
+winstonphones/skills-agentic-workflows-that-read-the-room,0,2026-12-08,AI Agent
+wcall/skills-agentic-workflows-that-read-the-room,0,2026-12-08,AI Agent
+Dani-Emiliano/skills-agentic-workflows-that-read-the-room,0,2026-12-08,AI Agent
+springboardmentor06-byte/Agentic_AI_Safety_with_constructive_risk_analysis,0,2026-12-08,AI Agent
+IlliaHrom/skills-agentic-workflows-that-read-the-room,0,2026-12-08,AI Agent
+ThibaultLesuisse/skills-agentic-workflows-that-read-the-room,0,2026-12-08,AI Agent
+egoist/mygo-render-skill,11,2026-12-08,AI Agent
+rafael-fu2025/ux-journey,33,2026-12-08,AI Agent
+Ir2O5/cocode-desktop,4,2026-12-08,AI Agent
+Pavan-Dwp/skills-agentic-workflows-that-read-the-room3,0,2026-12-08,AI Agent
+Akwinde/skills-agentic-workflows-that-read-the-room1,0,2026-12-08,AI Agent
+murakandishruthi1921-lgtm/Intelligent-Task-Planning-and-Execution-Using-Agentic-AI,0,2026-12-08,AI Agent
+Snehal-Singh174/Full-stack-generative-and-Agentic-AI-with-python,0,2026-12-08,AI Agent
+ismail-elahmar/Agentic-AI-pour-le-matching-CV-Job-Description,0,2026-12-08,AI Agent
+jfkproductions/Project-AI-Powered-Agentic-Workflow-for-Project-Management,0,2026-12-08,AI Agent
+tornikegomareli/airbridge,15,2026-12-08,AI Agent
+GusDev2026/https-github.com-LIDR-academy-temp-agentic-engineer-flowsync,0,2026-12-08,AI Agent
+vedsb/Agentic-AI-with-LangGraph_-Smart-Company-Helpdesk-Agent,0,2026-12-08,AI Agent
+TillMatthis/fernanzeiger,10,2026-12-08,AI Agent
+VoyageWang/SAGE,2,2026-12-08,AI Agent
+HemaBotsa/Agentic---RAG-system-for-banking-policy-and-regulatory-compliance-analysis-,0,2026-12-08,RAG
+Garima-0911/InsightAgent-Agentic-RAG-Assistant-for-Sales-and-Customer-Analytics,0,2026-12-08,RAG
+VikramR8/Agentic_AI_chatbot_with_FastAPI_LangGraph_and_Streamlit,0,2026-12-08,AI Agent
+11wonder/poe2-foundry,10,2026-12-08,AI Agent
+hugovangeles/crowdcode,1,2026-12-08,AI Agent
+WMRBYY/Mye-e-commerce-Agents-full-process,8,2026-12-08,AI Agent
+k4rthickx22/Agentic-AI-Clinical-Diagnosis-and-Decision-Support-System-Phase-One1,0,2026-12-08,AI Agent
+ji04/Agent01,0,2026-12-08,AI Agent
+theowiik/travel-agent-squared,0,2026-12-08,AI Agent
+thulaen/leviathan,0,2026-12-08,AI Agent
+hugoev/AgentSpace,0,2026-12-08,AI Agent
+larahvidotto/larahvidotto,0,2026-12-08,AI Agent
+Ericcsr/colab-studio,0,2026-12-08,AI Agent
+cmmtscpr3/cicero,0,2026-12-08,AI Agent
+KRISH3567/KRISH3567,2,2026-12-08,AI Agent
+masboyalexandria/agensi-agent-web,0,2026-12-08,AI Agent
+JayminPatelDeveloper/open-utility-agent,0,2026-12-08,AI Agent
+OpenAgenticFramework/oaf-orchestrator,0,2026-12-08,AI Agent
+koliomkar363/langchain,0,2026-12-08,RAG
+TeslaCloud/flux-agents,0,2026-12-08,AI Agent
+outlierstudio/warden,0,2026-12-08,AI Agent
+OpenAgenticFramework/oaf-runner,0,2026-12-08,AI Agent
+OpenAgenticFramework/oaf-box,0,2026-12-08,AI Agent
+michael-sd/orchestrator,0,2026-12-08,AI Agent
+honuware/workstation_tools,0,2026-12-08,AI Agent
+Shantanu-00/flytbase,0,2026-12-08,AI Agent
+datteswararao/Agent-SED,0,2026-12-08,AI Agent
+omegaraven135790/Outpost,0,2026-12-08,AI Agent
+Alkaid472/homeward,0,2026-12-08,AI Agent
+OpenAgenticFramework/oaf-engines,0,2026-12-08,AI Agent
+steinhaueralex2005/kamenia-agent-check,0,2026-12-08,AI Agent
+Ilesanmi-Crown/oja-lagos,1,2026-12-08,AI Agent
+OpenAgenticFramework/oaf-api,0,2026-12-08,AI Agent
+briantrivo/sungrid-tariff-oracle,0,2026-12-08,AI Agent
+prabshivi/laywright-autonomous-agents,0,2026-12-08,AI Agent
+zeeshan-dev-786/Final_Updated_Ai_Autonomous_Agent,0,2026-12-08,AI Agent
+llvm-la/dsh-superagent,0,2026-12-08,AI Agent
+Duioolllll/Vivarium,0,2026-12-08,AI Agent
+AdminNull0/cmc-sentinel,0,2026-12-08,AI Agent
+axper777/axper777,0,2026-12-08,AI Agent
+alchemicduncan/rct-agent-py,0,2026-12-08,AI Agent
+arman1o1/dextral,0,2026-12-08,AI Agent
+eyaderouiche/TuniSovereign-AI,0,2026-12-08,AI Agent
+lightkeeper90/grok-nakamoto,0,2026-12-08,AI Agent
+MarkLernReBar/agent-mandate-gateway,0,2026-12-08,AI Agent
+Prog-Ben/RUHI-AI,1,2026-12-08,AI Agent
+4Quaranz/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f,0,2026-12-08,AI Agent
+Lost-From-Light110/WorldSim,0,2026-12-08,AI Agent
+shangenb666/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f,0,2026-12-08,AI Agent
+arjungoswami/meta-token-optimizer,0,2026-12-08,AI Agent
+AustinYSC/OpenClaw,0,2026-12-08,AI Agent
+at-inc/openclaw,0,2026-12-08,AI Agent
+openclawMarket/openclawMarket.github.io,0,2026-12-08,AI Agent
+4GeeksAcademy/openclaw_gabrielajara2982,0,2026-12-08,AI Agent
+openclawzhangchong/openclawzhangchong,0,2026-12-08,AI Agent
+Tiburonchin/openclaw-hub,0,2026-12-08,AI Agent
+CBrisko/openclaw-assistant,0,2026-12-08,AI Agent
+yham5016-source/openclaw-oauth,0,2026-12-08,AI Agent
+lucassmv10-star/openclaw-render,0,2026-12-08,AI Agent
+SanderMeij/openclaw-household,0,2026-12-08,AI Agent
+angeloboustany/Openclaw_cloud,0,2026-12-08,AI Agent
+dristau77/openclaw-gitea,0,2026-12-08,AI Agent
+aratdiesel-lgtm/openclaw_aratdiesel,0,2026-12-08,AI Agent
+mharoonkhan326-ship-it/openclaw-gateways,0,2026-12-08,AI Agent
+jpalarcon-kaptiva/openclaw-connection,0,2026-12-08,AI Agent
+amuxai/openclaw-amuxai-provider,0,2026-12-08,AI Agent
+s0kkia/openclaw-npm-mirror-installer,0,2026-12-08,AI Agent
+DuRunzhe/openclaw-model-log,0,2026-12-08,AI Agent
+yqs13229237827-alt/openclaw-digital-employee,0,2026-12-08,AI Agent
+FINUSAM/OpenClaw-Setup,0,2026-12-08,AI Agent
+4GeeksAcademy/openclaw-luisrico13,0,2026-12-08,AI Agent
+CatsAreCool710/openclaw-chat-plugins,0,2026-12-08,AI Agent
+digitalfrost84/openclaw-mcp-bridge,0,2026-12-08,AI Agent
+ARG-NCTU/lab09-openclaw,0,2026-12-08,AI Agent
+mattjgalloway/openclaw-whatsapp-proxy,0,2026-12-08,AI Agent
+warblerfuse549/openclaw-awesome-skills-mcp,0,2026-12-08,AI Agent
+SeoyeonSanders/openclaw-mcp-server-mcp,0,2026-12-08,AI Agent
+ggb-nb/wechat-hardened-openclaw-plugin,1,2026-12-08,AI Agent
+bastian80821/bastian80821.github.io,0,2026-12-08,AI Agent
+noah-hayes-dev/EON,0,2026-12-08,AI Agent
+ketanparashar/ketanparashar.github.io,0,2026-12-08,AI Agent
+NazariiTheBest/gl_test_task,0,2026-12-08,AI Agent
+srice08/ClawCards,0,2026-12-08,AI Agent
+matevzg/SubQDecisionExtension,0,2026-12-08,AI Agent
+matevzg/MicrosoftFoundryDecisionExtension,0,2026-12-08,AI Agent
+pricebelldev/pricebell-plugin,0,2026-12-08,AI Agent
+huliangfox/monthly-annual-report-ppt,0,2026-12-08,AI Agent
+DauzTroublemaker/electron-app-reverse-engineering-skill,0,2026-12-08,AI Agent
+ohspotted/ohspotted-plugin,0,2026-12-08,AI Agent
+outrcore/outrcore-mcp,0,2026-12-08,AI Agent
+Frontier-App-Labs/astro-diy,0,2026-12-08,AI Agent
+EphraiemSarabamoun/loyalty-bench,0,2026-12-08,AI Agent
+zk8080/super-agent,0,2026-12-08,AI Agent
+Trip-com-Group/trip-deals-plugin,0,2026-12-08,AI Agent
+sovit79/session-tracker,1,2026-12-08,AI Agent
+kitiyeung/conch,0,2026-12-08,AI Agent
+kitiyeung/reef,0,2026-12-08,AI Agent
+agentapigate-dev/web-search-mcp-skill,0,2026-12-08,AI Agent
+arbengine/mailbox-bot-skills,0,2026-12-08,AI Agent
+kitiyeung/clawback,1,2026-12-08,AI Agent
+felipeperezlamana-sketch/suppicker-mcp,0,2026-12-08,AI Agent
+tmwgsicp/skills,0,2026-12-08,AI Agent
+endpoint527/facefusion-roop-studio-pro,0,2026-12-08,AI Agent
+quail8286/jira-linear-notion-mcp,0,2026-12-08,AI Agent
+hypervisor42/comfyui-hunyuan-video-workflow,0,2026-12-08,AI Agent
+basilwheat32/flashattention3-win-cuda-portable,0,2026-12-08,AI Agent
+emacs596/docker-k8s-ops-mcp,0,2026-12-08,AI Agent
+tinroof78/comfyui-flux-fp8-node-workflow,0,2026-12-08,AI Agent
+vern431/claude-max-api-proxy-portable,0,2026-12-08,AI Agent
+sugar4794/f5-tts-voice-cloner-pro,0,2026-12-08,AI Agent
+tGentry71/flashattention3-win-cuda-portable,0,2026-12-08,AI Agent
+montes59/postgres-supabase-mcp,0,2026-12-08,AI Agent
+memoize783/sageattention2-win-whl-pro,0,2026-12-08,AI Agent
+kotlin57/shodan-censys-osint-mcp,0,2026-12-08,AI Agent
+sugar4794/exllamav3-tabbyapi-win-webui,0,2026-12-08,AI Agent
+cemm6342/redis-qdrant-vector-mcp,0,2026-12-08,AI Agent
+watermilllamport/facefusion-roop-studio-pro,0,2026-12-08,AI Agent
+sidecarthrift9294/deepseek-r2-local-tui-portable,0,2026-12-08,AI Agent
+MarionSchafer59/exllamav3-tabbyapi-win-webui,0,2026-12-08,AI Agent
+Auxoverse/cli-backend,0,2026-12-08,AI Agent
+lucassaavedraia/vektor-open-intelligence,1,2026-12-08,AI Agent
+Ashutosh2M/Worth,1,2026-12-08,AI Agent
+siamthanathack/sth-colab-cyber,20,2026-12-08,AI Agent
+brnd-corp/x-viral,10,2026-12-08,AI Agent
+Pacers31Colts18/ClaudeCode,0,2026-12-08,AI Agent
+donjetajashariAUp/ClaudeCode,0,2026-12-08,AI Agent
+Manyamjagathveeravenkatsai/ClaudeCodeDevelopment,0,2026-12-08,AI Agent
+alexdev-pixel/ClaudeCodexHeroes,0,2026-12-08,AI Agent
+kalAImero/ClaudeCodeForensics,0,2026-12-08,AI Agent
+Manyamjagathveeravenkatsai/ClaudeCodeDev1,0,2026-12-08,AI Agent
+SachinC8041/Spendly_ClaudeCodePractice,0,2026-12-08,AI Agent
+mumundum/Anthropic-ClaudeCode-NativeInstaller,0,2026-12-08,AI Agent
+paulojunior5-stack/claude-code,0,2026-12-08,AI Agent
+sajadhishim/Claude-code,0,2026-12-08,AI Agent
+davidgc2008/Claude-Code,0,2026-12-08,AI Agent
+jangjiho21/claude-code,0,2026-12-08,AI Agent
+arbiasbala1/claude-code,0,2026-12-08,AI Agent
+Martin-verstate/Claude-Code,0,2026-12-08,AI Agent
+TommyToolGuy/Claude-Code,0,2026-12-08,AI Agent
+foster-KLCS/Claude-code,0,2026-12-08,AI Agent
+AlexSzefezuk/pinline-claude-code,0,2026-12-08,AI Agent
+devgrid-inc/claude-code-plugin,0,2026-12-08,AI Agent
+katahide100/claude-code-test,0,2026-12-08,AI Agent
+PIzarogerald/Claude-code-project,0,2026-12-08,AI Agent
+ValachPatrik/claude-code-config,0,2026-12-08,AI Agent
+MohamedElgamal3010/claude-code-pet,0,2026-12-08,AI Agent
+Ajaybganesan/claude_code_review,0,2026-12-08,AI Agent
+Prabhnoor3356/Pocket-Claude-Code,0,2026-12-08,AI Agent
+Gedeon1486/compactacion-claude-code,0,2026-12-08,AI Agent
+ohta-rh/claude-code-philosophy,0,2026-12-08,AI Agent
+yoshinorikon/claude-code-handson,0,2026-12-08,AI Agent
+abe-portfolio/claude-code-learning,0,2026-12-08,AI Agent
+JG-OLIVEIRA/quiz-claude-code,0,2026-12-08,AI Agent
+IvsonEmanuel22/tem-claude-code,1,2026-12-08,AI Agent
+Nathapons/claude-code-template,0,2026-12-08,AI Agent
+thebixtools/claude-code-optimizer,0,2026-12-08,AI Agent
+hey-bernard/claude-code-course,0,2026-12-08,AI Agent
+IbuAR/claude-code-mods,0,2026-12-08,AI Agent
+Emissary-Tech/claude-code-router,0,2026-12-08,AI Agent
+usedamor/claude-code-extras,0,2026-12-08,AI Agent
+hussaintanzeer655-ship-it/free-claude-code,0,2026-12-08,AI Agent
+stephendeslate/claude-code-workflow,0,2026-12-08,AI Agent
+keystone-ai-advisory/claude-code-security,0,2026-12-08,AI Agent
+hiritikk/claude-code-statusline,0,2026-12-08,AI Agent
+Chirag7026/Claude-code-contribution,0,2026-12-08,AI Agent
+ngothanhtung/claude-code-glb,0,2026-12-08,AI Agent
+3354yv-art/claude-code-hebrew,0,2026-12-08,AI Agent
+rebasedrift/claude-code-mcp,0,2026-12-08,AI Agent
+clanker25/learn-claude-code,0,2026-12-08,AI Agent
+barrynauta/claude-code-skills,0,2026-12-08,AI Agent
+JCNavarroG/claude-code-bitacora,0,2026-12-08,AI Agent
+felipesebben/claude_code_class,0,2026-12-08,AI Agent
+rdtowers/claude-code-mods,0,2026-12-08,AI Agent
+christopher2912sekaran-crypto/claude-code-setup,0,2026-12-08,AI Agent
+4hessa/MINI-CLAUDE-CODE,0,2026-12-08,AI Agent
+cathyzhang0905/claude-codex-live,0,2026-12-08,AI Agent
+pedrosilvadata/claude-code-statusline,0,2026-12-08,AI Agent
+craigloewen-msft/devcontainer-claude-code,0,2026-12-08,AI Agent
+kishorek-ux/claude-code-capstone,0,2026-12-08,AI Agent
+jorden-parker/claude-code-governor,0,2026-12-08,AI Agent
+Areo-RGB/amazing-claude-code,0,2026-12-08,AI Agent
+syu-kuri/claude-code-toolkit,0,2026-12-08,AI Agent
+kataoka-no1s/claude-code-test,0,2026-12-08,AI Agent
+niuyuanzhao/claude-code-kit,0,2026-12-08,AI Agent
+mandarrari-del/funnel-sales,21,2026-12-08,AI Agent
+Getty/hermes-claude-code-sessions,0,2026-12-08,AI Agent
+newlife70723/claude-code-app-look,0,2026-12-08,AI Agent
+harinaik1205/claude-code-full-course,0,2026-12-08,AI Agent
+zhekasystema/claude-code-model-agents,0,2026-12-08,AI Agent
+TariqDev43/claude-code-skills-lite,0,2026-12-08,AI Agent
+Jo1hus/claude-code-skills-starter,0,2026-12-08,AI Agent
+alex198514/claude-code-trading-rules,0,2026-12-08,AI Agent
+b915ds/claude-code-lean-kit,0,2026-12-08,AI Agent
+wanglianga/claude-code-11-169,0,2026-12-08,AI Agent
+Woo0ood/claude-code-desktop-remote,0,2026-12-08,AI Agent
+Winserver-net/claude-code-windows-vps,0,2026-12-08,AI Agent
+gamgustavo/workshop-claude-code-ia,0,2026-12-08,AI Agent
+keystone-ai-advisory/claude-code-agent-sdk,0,2026-12-08,AI Agent
+rewin0087/claude-code-ticket-plan,0,2026-12-08,AI Agent
+aurelianxvi/claude-code-in-production,0,2026-12-08,AI Agent
+anurudhpratapsingh870-debug/CLAUDE-CODE-AI-SYUDIO,0,2026-12-08,AI Agent
+jeffersongoncalves/awesome-claude-code-plugins,1,2026-12-08,AI Agent
+pete-builds/claude-code-statusline-pill,0,2026-12-08,AI Agent
+jordanaroth/claude-code-infra-book,0,2026-12-08,AI Agent
+grobomo/claude-code-server-setup,0,2026-12-08,AI Agent
+pyo68217/claude-code-lead-enrichment,1,2026-12-08,AI Agent
+farmer0010/codecrafters-claude-code-java,0,2026-12-08,AI Agent
+alikerock/claude-code-for-publishers,0,2026-12-08,AI Agent
+gguirocha/claude-code-project-flow,0,2026-12-08,AI Agent
+iamnippon/free-claude-code-setup,1,2026-12-08,AI Agent
+dwdhwszmm6-svg/claude-code-starter-kit,0,2026-12-08,AI Agent
+yewkubectl/claude-code-cli-mcp,0,2026-12-08,AI Agent
+ranajawadriaz/claude-code-account-switcher,0,2026-12-08,AI Agent
+AutoGusX/claude-code-cost-ledger,0,2026-12-08,AI Agent
+Jo1hus/claude-code-instruction-audit,0,2026-12-08,AI Agent
+wanglianga/claude-code-11-167,0,2026-12-08,AI Agent
+diymail01/claude-code-skills-inventory,0,2026-12-08,AI Agent
+orgadnoam85/Claude-Codex-Chrome-Bridge,0,2026-12-08,AI Agent
+mrummuka/claude-code-machine-tools,0,2026-12-08,AI Agent
+wanglianga/claude-code-11-164,0,2026-12-08,AI Agent
+thureintun234/claude-code-learning-lab,0,2026-12-08,AI Agent
+WeiJ0/claude-code-presidio-guard,0,2026-12-08,AI Agent
+wanglianga/claude-code-11-163,0,2026-12-08,AI Agent
+wanglianga/claude-code-11-165,0,2026-12-08,AI Agent
+Penny9352/claude-code-relay-setup,0,2026-12-08,AI Agent
+jund0/claude-code-practical-guide,0,2026-12-08,AI Agent
+wanglianga/claude-code-11-166,0,2026-12-08,AI Agent
+aclue-de/claude-code-hands-on,0,2026-12-08,AI Agent
+shenmingganlin/vscode-claude-codex-handoff,0,2026-12-08,AI Agent
+PIzarogerald/claude-code-project-main,0,2026-12-08,AI Agent
+dicroce/pegboard,2,2026-12-08,AI Agent
+imagine-art/cli,14,2026-12-08,AI Agent
+XiaJiuge/claude-code-ui-patch-zh,0,2026-12-08,AI Agent
+TomHagiladi/claude-code-workshop-12-26,0,2026-12-08,AI Agent
+moritalous/claude-code-factory-manual-sample,0,2026-12-08,AI Agent
+alanpittman/claude-code-cli-ai-mcp,0,2026-12-08,AI Agent
+Yalemu12/claude-code-clone-w-typescript,0,2026-12-08,AI Agent
+DusanLuketic/a2ui-claude-code,0,2026-12-08,AI Agent
+promiseauk52/claude-code-api-mcp-config,0,2026-12-08,AI Agent
+AgemameSutachi/session-resumer-for-claude-code,0,2026-12-08,AI Agent
+Ajaybganesan/Claude_code_review_final_running,0,2026-12-08,AI Agent
+PIzarogerald/claude-code-project-main-1,0,2026-12-08,AI Agent
+wanglianga/claude-code-11-164-feature-3,0,2026-12-08,AI Agent
+wanglianga/claude-code-11-167-feature-1,0,2026-12-08,AI Agent
+wanglianga/claude-code-11-158-feature-2,0,2026-12-08,AI Agent
+wanglianga/claude-code-11-165-feature-4,0,2026-12-08,AI Agent
+wanglianga/claude-code-11-167-feature-2,0,2026-12-08,AI Agent
+wanglianga/claude-code-11-166-feature-1,0,2026-12-08,AI Agent
+wanglianga/claude-code-11-165-feature-1,0,2026-12-08,AI Agent
+terezakohutova/claude-code-two-way-git-backup,0,2026-12-08,AI Agent
+wanglianga/claude-code-11-165-feature-3,0,2026-12-08,AI Agent
+wanglianga/claude-code-11-163-feature-5,0,2026-12-08,AI Agent
+wanglianga/claude-code-11-163-feature-2,0,2026-12-08,AI Agent
+wanglianga/claude-code-11-167-feature-5,0,2026-12-08,AI Agent
+wanglianga/claude-code-11-164-feature-2,0,2026-12-08,AI Agent
+wanglianga/claude-code-11-166-feature-3,0,2026-12-08,AI Agent
+wanglianga/claude-code-11-162-feature-5,0,2026-12-08,AI Agent
+wanglianga/claude-code-11-164-feature-5,0,2026-12-08,AI Agent
+wanglianga/claude-code-11-166-feature-2,0,2026-12-08,AI Agent
+wanglianga/claude-code-11-165-feature-2,0,2026-12-08,AI Agent
+wanglianga/claude-code-11-166-feature-5,0,2026-12-08,AI Agent
+aws-samples/sample-cscf-guard-for-claude-code,0,2026-12-08,AI Agent
+wanglianga/claude-code-11-166-feature-4,0,2026-12-08,AI Agent
+wanglianga/claude-code-11-167-feature-3,0,2026-12-08,AI Agent
+wanglianga/claude-code-11-163-feature-3,0,2026-12-08,AI Agent
+wanglianga/claude-code-11-163-feature-4,0,2026-12-08,AI Agent
+wanglianga/claude-code-11-167-feature-4,0,2026-12-08,AI Agent
+wanglianga/claude-code-11-164-feature-4,0,2026-12-08,AI Agent
+wanglianga/claude-code-11-164-feature-1,0,2026-12-08,AI Agent
+wanglianga/claude-code-11-163-feature-1,0,2026-12-08,AI Agent
+wanglianga/claude-code-11-165-feature-5,0,2026-12-08,AI Agent
+yunusgulcu/claude-plugins,1,2026-12-08,AI Agent
+IliasKoul18/claude-test,0,2026-12-08,AI Agent
+kasaraexp/claude-code-cursor-codex-ru-kz-setup,0,2026-12-08,AI Agent
+renato-saldanha/ccs-sdd,0,2026-12-08,AI Agent
+kagtgi/agent-connector,5,2026-12-08,AI Agent
+Juliana-Rates/Site-Clinvet,0,2026-12-08,AI Agent
+IzzyAIR/IZZY_SKILLS,0,2026-12-08,AI Agent
+dviraz90/claude-orchestra,0,2026-12-08,AI Agent
+DreamC0der-AI/CCaaS,0,2026-12-08,AI Agent
+cassiohalmeida/ddev-claude-herdr,0,2026-12-08,AI Agent
+jannatsamadov/ControllerClaude,0,2026-12-08,AI Agent
+SaenLabs/sl-kit,2,2026-12-08,AI Agent
+izawa/agentbus,0,2026-12-08,AI Agent
+metraflaxtech-png/mcp-server-git-history,0,2026-12-08,AI Agent
+TristanKok/claude-setup,0,2026-12-08,AI Agent
+hungryangel/claude-paper-setup,5,2026-12-08,AI Agent
+julien-m/session-tasks-claude,0,2026-12-08,AI Agent
+KaushalDokania/agent-skills,0,2026-12-08,AI Agent
+brooksur/cc,0,2026-12-08,AI Agent
+haziqlandge/claudeMods,0,2026-12-08,AI Agent
+Serge-Evich/ToDoManager,0,2026-12-08,AI Agent
+amokan/rex-scripts,0,2026-12-08,AI Agent
+marcosviniciuszz/claude-journaling-skill,0,2026-12-08,AI Agent
+thatsjet/jetos,2,2026-12-08,AI Agent
+Medal-Social/skills,0,2026-12-08,AI Agent
+acooldora/launch-video-skills,3,2026-12-08,AI Agent
+Yuwangzhi/canada-conference-visa-skill,15,2026-12-08,AI Agent
+szchan/agy-claude-plugins,3,2026-12-08,AI Agent
+7chjp/c-usage-widget,0,2026-12-08,AI Agent
+MiloChap/whip-claude,0,2026-12-08,AI Agent
+deekshith031/SpendWise,0,2026-12-08,AI Agent
+yiwei00/claude-config,0,2026-12-08,AI Agent
+peritus-slf/peritus-plugins,0,2026-12-08,AI Agent
+eric-eaton/MAVstack,0,2026-12-08,AI Agent
+kant-ra/kbp-fancam,0,2026-12-08,AI Agent
+cauacampos/claude-study,0,2026-12-08,AI Agent
+Seonghwa-RnD-Center/piping-stack,0,2026-12-08,AI Agent
+royalkitsune/claude-skills-dev,0,2026-12-08,AI Agent
+Yonggiee/clickhouse-skills,0,2026-12-08,AI Agent
+cephalonhq/cephalon-plugins,0,2026-12-08,AI Agent
+sarwath-hussain23/goai-exec-assistant,0,2026-12-08,AI Agent
+Genarocg/tasky,0,2026-12-08,AI Agent
+nftsiz/claude-agents,0,2026-12-08,AI Agent
+robbiegothub/Claude-Sakura-Dreamscape-mods,2,2026-12-08,AI Agent
+cc-code-examples/successful-mosquito-226796,0,2026-12-08,AI Agent
+Nikkita-patidar/spendly,0,2026-12-08,AI Agent
+DO-SAY-GO/grip-plugin,0,2026-12-08,AI Agent
+vissiacompany-ship-it/funil-vendas-skills,0,2026-12-08,AI Agent
+cc-code-examples/cheerful-sardine-634222,0,2026-12-08,AI Agent
+OMKD23/baobab-plugin,0,2026-12-08,AI Agent
+jymchng/remote-subagent-plugin,0,2026-12-08,AI Agent
+marvinveliz-lab/marvin-astro-site,0,2026-12-08,AI Agent
+cc-code-examples/gentle-beaver-235713,0,2026-12-08,AI Agent
+biedongbin/dsh-cli-panel,0,2026-12-08,AI Agent
+maxitoryeli/alfa-quiz,0,2026-12-08,AI Agent
+AlphaPilotHQ/alphapilot-plugin,0,2026-12-08,AI Agent
+shubhamrsarda/spendly,0,2026-12-08,AI Agent
+Campaign-Monitor-Agent-Week/subagent-viewer,0,2026-12-08,AI Agent
+2930Harsh/spendly,0,2026-12-08,AI Agent
+mikeplotnikov/handoff-skill,0,2026-12-08,AI Agent
+cc-code-examples/shiny-whale-402318,0,2026-12-08,AI Agent
+ohnotnow/claude-subagent-ask,0,2026-12-08,AI Agent
+Woo0ood/homebrew-tap,0,2026-12-08,AI Agent
+Ktojan/lifting_claude_course,0,2026-12-08,AI Agent
+olaruionut01/qa-claudecode-lab,0,2026-12-08,AI Agent
+verzth/claude-bandbar,0,2026-12-08,AI Agent
+LeoTiunn/webmux,0,2026-12-08,AI Agent
+farmanp/farmstack,0,2026-12-08,AI Agent
+alyshanmaredia/spendly,0,2026-12-08,AI Agent
+horizontalsoloutionsoni-boop/claude-skills-liste,0,2026-12-08,AI Agent
+lu2gi2/Ma-UI,0,2026-12-08,AI Agent
+raghib-aftab/spendly,0,2026-12-08,AI Agent
+geevarghesekthomas84-sys/gg,1,2026-12-08,AI Agent
+haydenholligan/sessions,0,2026-12-08,AI Agent
+phamviet86/worker-hub,0,2026-12-08,AI Agent
+Dominikg77/trading-sweep-setup,0,2026-12-08,AI Agent
+luisRayuso/claude-foreman-mcp,0,2026-12-08,AI Agent
+sakuraoxo-clio/weiyu-sfx-cue,8,2026-12-08,AI Agent
+ricardo-angelo/kit-sdd-requisitos,2,2026-12-08,AI Agent
+TravisCS/mac-setup-walkthrough,0,2026-12-08,AI Agent
+qch2012/agent-skills,0,2026-12-08,AI Agent
+maltsev-dev/aisdlc,0,2026-12-08,AI Agent
+krishgx/firstwright,1,2026-12-08,AI Agent
+cornshuckin/cornshuckin-skills,0,2026-12-08,AI Agent
+claim-tools-lab/claim-verify-hook,0,2026-12-08,AI Agent
+Szii/claude-plugins,0,2026-12-08,AI Agent
+create4chris-source/estateforge,0,2026-12-08,AI Agent
+liudq38-arch/cc-capsule,0,2026-12-08,AI Agent
+danielc852/claudeswitch,1,2026-12-08,AI Agent
+yasserharsi-0/claude_skills,0,2026-12-08,AI Agent
+c-o-y/agent-harness,0,2026-12-08,AI Agent
+neeschit/eco-router,0,2026-12-08,AI Agent
+CodeInfinity-Pty-Ltd/claude-skills,0,2026-12-08,AI Agent
+jagmeet/skills,0,2026-12-08,AI Agent
+psychobarge/pi-memory-forge,0,2026-12-08,AI Agent
+EPOCHDevs/EpochAgentPlugin,0,2026-12-08,AI Agent
+rommapp/agent-skills,1,2026-12-08,AI Agent
+letterstory/agent-plugins,0,2026-12-08,AI Agent
+freevibing/firecloud-plugins,0,2026-12-08,AI Agent
+PrincipalLewis/vados-skills,0,2026-12-08,AI Agent
+ann298/day-sign-deck,0,2026-12-08,AI Agent
+riecodes/opisina,0,2026-12-08,AI Agent
+jugaljoshi1735-jj/agent-guardrails,0,2026-12-08,AI Agent
+Cosmos-Entity/plugins,0,2026-12-08,AI Agent
+royalkitsune/claude-skills-personal,0,2026-12-08,AI Agent
+wondotai/won-plugins,0,2026-12-08,AI Agent
+andraecari/devwatch,0,2026-12-08,AI Agent
+evkaurov/precomp-null-agent,0,2026-12-08,AI Agent
+runbylinh/ads-agent-plugin,0,2026-12-08,AI Agent
+attomius321/SessionLedger,0,2026-12-08,AI Agent
+petmakris/claude-plugin-settings,0,2026-12-08,AI Agent
+Arihant25/cc-gui,0,2026-12-08,AI Agent
+sosminasyan/task-flow,0,2026-12-08,AI Agent
+hrvojekindl/grid-studies-setup,0,2026-12-08,AI Agent
+suiducrossing/ekko-studio-plugin-skill-router,2,2026-12-08,AI Agent
+teamslo/momo-agent,0,2026-12-08,AI Agent
+hamidov-002/granatos-plugin,0,2026-12-08,AI Agent
+teplyyk/10min-countries-studio,0,2026-12-08,AI Agent
+densik1026-stack/godot-hd2d,0,2026-12-08,AI Agent
+yoo-jaewon/contest-finisher,1,2026-12-08,AI Agent
+christian-swtpls/agent-tower-public,0,2026-12-08,AI Agent
+stackdeckhq/agent-outage-guard,0,2026-12-08,AI Agent
+walyson-scarazzati/uigen-project,0,2026-12-08,AI Agent
+hwhh/ai-skills,0,2026-12-08,AI Agent
+walyson-scarazzati/queries,0,2026-12-08,AI Agent
+MooseDevPJS/Nunchaku,1,2026-12-08,AI Agent
+Ahad690/checkpoint-memory,0,2026-12-08,AI Agent
+Chetan-6377/relay-site,0,2026-12-08,AI Agent
+hydrangea111/claude-chats-cloud,0,2026-12-08,AI Agent
+kent12t/claude-config,0,2026-12-08,AI Agent
+Holy-Coders/open-calls-plugin,0,2026-12-08,AI Agent
+aiworkskill2026-sketch/aiskillhub-plugins,0,2026-12-08,AI Agent
+ashahinL/claude-work-config,0,2026-12-08,AI Agent
+marco1501/claude-usage-status,0,2026-12-08,AI Agent
+davejohnson/agent-setup,0,2026-12-08,AI Agent
+Corven-ide/corven-claude-plugin,0,2026-12-08,AI Agent
+Pealsh/TokenDock,1,2026-12-08,AI Agent
+KoSukeWork/kopitiam-bridge,0,2026-12-08,AI Agent
+HopsDude/claude-aurora-progress,0,2026-12-08,AI Agent
+ClimStefan/ranks-hawk-marketplace,0,2026-12-08,AI Agent
+B3Pop/ios-JournalApp,0,2026-12-08,AI Agent
+LeannDev/software-factoryx,0,2026-12-08,AI Agent
+johncoelho/skills,0,2026-12-08,AI Agent
+TortoiseWolfe/Claude_Commandz,0,2026-12-08,AI Agent
+JJordan0C/owlr-ai,0,2026-12-08,AI Agent
+rohasbond/luxlifting-plugin,0,2026-12-08,AI Agent
+diymail01/nixos-setup-claude,0,2026-12-08,AI Agent
+masyahook/dotfiles,0,2026-12-08,AI Agent
+rayandrissi06-rgb/pub-montage,0,2026-12-08,AI Agent
+Minjiyoooo/Xi-Wen-v2.0,1,2026-12-08,AI Agent
+Tulip-Tech/claude-monitor-plugin,0,2026-12-08,AI Agent
+tadyuh76/toon-video-making,0,2026-12-08,AI Agent
+rozekszymon/claude-skills,0,2026-12-08,AI Agent
+Zeldown/claude-halo,2,2026-12-08,AI Agent
+Abdelrhman-Hosny/anki-claude-workflow,0,2026-12-08,AI Agent
+unik-ai/unik-agent,0,2026-12-08,AI Agent
+shwetankumar/plan-usage-indicator,0,2026-12-08,AI Agent
+7zones/toon-video-making,0,2026-12-08,AI Agent
+renanbs/toolbelt,0,2026-12-08,AI Agent
+sazzaddbtech/bangla-claude-skills,0,2026-12-08,AI Agent
+will2zhaoyc/dsh-hooks,0,2026-12-08,AI Agent
+mlmeehan/claude-kit,0,2026-12-08,AI Agent
+svllvsxprod/dpages-plugin,0,2026-12-08,AI Agent
+aprameyak/laptop-cleanup,0,2026-12-08,AI Agent
+LabTelc/leap-reconstruction-skill,0,2026-12-08,AI Agent
+duriannhi-svg/qa-explore,1,2026-12-08,AI Agent
+trondarild/language-adventure,0,2026-12-08,AI Agent
+mc-jeon/remotion-video-course,0,2026-12-08,AI Agent
+JiEung2/answer-tabs,0,2026-12-08,AI Agent
+Rodrigosx7/editar-video,1,2026-12-08,AI Agent
+andreifelipe13/orbit,0,2026-12-08,AI Agent
+saltluxedu/saltlux-year-end-1209,0,2026-12-08,AI Agent
+iagoab93/kit-boas-praticas,0,2026-12-08,AI Agent
+privatekey7/skill-scout,0,2026-12-08,AI Agent
+clubedoschefes/blackbox-videoeditor,0,2026-12-08,AI Agent
+dnakhla/fde-kit,0,2026-12-08,AI Agent
+mckang/pixel-agent-office,0,2026-12-08,AI Agent
+zeusecurity/context-checkpoint,0,2026-12-08,AI Agent
+nicobellickcr/escenai,0,2026-12-08,AI Agent
+creav-studio/k-site-tells,0,2026-12-08,AI Agent
+max-mainnet/saas-admin-harness,0,2026-12-08,AI Agent
+NhutTran-Nik/crab-mascot,0,2026-12-08,AI Agent
+mhandler1991/Claude-Skills,0,2026-12-08,AI Agent
+AndreaPerna/cimosa,0,2026-12-08,AI Agent
+stradinov/neb-site,0,2026-12-08,AI Agent
+zakoten/za-code-ten,0,2026-12-08,AI Agent
+sirleech/cadquery-skill,0,2026-12-08,AI Agent
+fxgal/claude-plugins,0,2026-12-08,AI Agent
+dengel/ergo-eval,0,2026-12-08,AI Agent
+SvenForge/devcontainer-features,0,2026-12-08,AI Agent
+rainsmaster/paseo-conversation-search,0,2026-12-08,AI Agent
+notinferred/caliper,2,2026-12-08,AI Agent
+bgowda14/CrossPoint,2,2026-12-08,AI Agent
+ataceltik/staj-tara,0,2026-12-08,AI Agent
+lemmiy33/akustika-mission-control,0,2026-12-08,AI Agent
+tihovinc/autocompact-template,0,2026-12-08,AI Agent
+lincq-cn/orca-ttft-tps,0,2026-12-08,AI Agent
+lukedlsantos/snoozey-skills,0,2026-12-08,AI Agent
+stingersonx228/claude-skills,0,2026-12-08,AI Agent
+Parra-Inc/revenue-hog-skills,0,2026-12-08,AI Agent
+gioragen/clockify-agents,0,2026-12-08,AI Agent
+chatipy/kinocraft,0,2026-12-08,AI Agent
+FARF12/claude-mobile,0,2026-12-08,AI Agent
+momito69/skills,0,2026-12-08,AI Agent
+mgarcera/deskthing-waiting,0,2026-12-08,AI Agent
+pvbiz-za/pvbiz-claude-plugin,0,2026-12-08,AI Agent
+kissizolda/partner-registry,0,2026-12-08,AI Agent
+Wyifei/botmux-agentcore,0,2026-12-08,AI Agent
+tohraan/lab-bridge,0,2026-12-08,AI Agent
+ybonda/stasho-plugin,1,2026-12-08,AI Agent
+theao-kim/jw1,0,2026-12-08,AI Agent
+jeking-illinois/illinois-splunk-plugins,0,2026-12-08,AI Agent
+vitormanita/plugin-creator,0,2026-12-08,AI Agent
+ahmettahae/claude-context-bar,0,2026-12-08,AI Agent
+dohyuny7/agy-delegate,0,2026-12-08,AI Agent
+royalkitsune/claude-skills-replit,0,2026-12-08,AI Agent
+abceddcoder/ai-usage-widget,0,2026-12-08,AI Agent
+PromptGorillasDev/towerwatch-lab,0,2026-12-08,AI Agent
+captainlalas/expense-tracker,0,2026-12-08,AI Agent
+glm02/kicad-geii-skill,0,2026-12-08,AI Agent
+papapitufo/atlas,0,2026-12-08,AI Agent
+maxverbeek/claude-picker,0,2026-12-08,AI Agent
+Hadeverl4/claude-remote,0,2026-12-08,AI Agent
+impactfactory/wintibees.github.io,0,2026-12-08,AI Agent
+Jeong-HunHee/claude-token-meter,0,2026-12-08,AI Agent
+tkabalin/omarchy-claude-sessions,0,2026-12-08,AI Agent
+richardmthompson/diagram-skills,1,2026-12-08,AI Agent
+ayushgupta7902/oncall-desk-launcher,0,2026-12-08,AI Agent
+mannarch/ki-zentrale,0,2026-12-08,AI Agent
+FishYorkCity67/stromausfall-modelle,0,2026-12-08,AI Agent
+erenufuktepe/loom,0,2026-12-08,AI Agent
+wescale/sdd-dojo,0,2026-12-08,AI Agent
+annahjy60/Reviews-to-innovation,0,2026-12-08,AI Agent
+Bellows-AI/dev-toolkit,0,2026-12-08,AI Agent
+Vicente-Depa/claude-antigravity,0,2026-12-08,AI Agent
+jaeyeopme/claude-media-view,0,2026-12-08,AI Agent
+AIMO-HQ/aimo-basic-plugin,0,2026-12-08,AI Agent
+swagter/upgrade-cli,0,2026-12-08,AI Agent
+timmy518/agentchat-studio,0,2026-12-08,AI Agent
+Jack-Long-2022/pyside6-taste,0,2026-12-08,AI Agent
+BryantDavis1986/game-pipeline,0,2026-12-08,AI Agent
+jaeyoon-choi/claude-plugins,0,2026-12-08,AI Agent
+cloud281HTX/hermes-sales-os,0,2026-12-08,AI Agent
+BrainyContent/highfort-plugins,0,2026-12-08,AI Agent
+emanbuildsai/skills,0,2026-12-08,AI Agent
+royalkitsune/claude-skills-jobhunt,0,2026-12-08,AI Agent
+Ian-Dill/Ai-art-gallery,0,2026-12-08,AI Agent
+filipvalica/wakelark,0,2026-12-08,AI Agent
+praveenkm3/capstone-portability,0,2026-12-08,AI Agent
+serhiishtokal/multikino-assistant,0,2026-12-08,AI Agent
+kiseok919-coder/korean-claude-skills,0,2026-12-08,AI Agent
+taferh/prose-kit,0,2026-12-08,AI Agent
+huydongtienpp-create/123456-guard,0,2026-12-08,AI Agent
+russelfotie777-source/claude-yeux-oreilles,2,2026-12-08,AI Agent
+dhiepraaa/agents-crew,0,2026-12-08,AI Agent
+mobilebox-dev/claude-plugin,0,2026-12-08,AI Agent
+sathishgs/mindmap-notes,0,2026-12-08,AI Agent
+olegmyssov/humanize-student-ru,0,2026-12-08,AI Agent
+ssrothman/simon-claude-marketplace,0,2026-12-08,AI Agent
+EduardoStrobe/radioped-cortes-estaticos,0,2026-12-08,AI Agent
+ChrisCollinDev/fabrico-astro-collections,0,2026-12-08,AI Agent
+Emilio-1993/vibe-run,0,2026-12-08,AI Agent
+369pankaj/open-voice-workbench,0,2026-12-08,AI Agent
+Medbouz1/claude-token-economy,0,2026-12-08,AI Agent
+zach-short/agent-status.nvim,0,2026-12-08,AI Agent
+apoishh/video-editor,0,2026-12-08,AI Agent
+namsic6460/no-eng-report,0,2026-12-08,AI Agent
+atomck1108/slvs,0,2026-12-08,AI Agent
+waleeedahmeed/ai-enablement-hub,0,2026-12-08,AI Agent
+vickyteke/arviva-space-claude,0,2026-12-08,AI Agent
+jj-171717/roblox-tycoon-skill,0,2026-12-08,AI Agent
+muratataturo/pocagentguard,0,2026-12-08,AI Agent
+pat-schoeps/cctrail,0,2026-12-08,AI Agent
+fightingZane/baton,0,2026-12-08,AI Agent
+deeplinkhq/kukatko,2,2026-12-08,AI Agent
+RubynVedder/skill-tree,0,2026-12-08,AI Agent
+chenyuchenx/personal-kit,0,2026-12-08,AI Agent
+nicolaselge/marcel-deck,0,2026-12-08,AI Agent
+mortalcornflake/never-say-it-twice,0,2026-12-08,AI Agent
+Jab-pnj/coach-formation,0,2026-12-08,AI Agent
+alllexey-dev/vibecoding-wrapped,0,2026-12-08,AI Agent
+zenrith-fluxman/banana-chat-mcp,0,2026-12-08,AI Agent
+fufu4826/lc-agents,0,2026-12-08,AI Agent
+vynt1811-svg/seo-keyword-research,0,2026-12-08,AI Agent
+ellie-bell-mdhs/tweak,0,2026-12-08,AI Agent
+rhwlffk2/session-desk,0,2026-12-08,AI Agent
+argong1/canvas-onenote-local-bridge,0,2026-12-08,AI Agent
+Pietro-Raimondi/ModContextDetail,0,2026-12-08,AI Agent
+codezxmax/LightTerminal,0,2026-12-08,AI Agent
+Hitarthbhatt/claude-session-dashboard,0,2026-12-08,AI Agent
+roeit10/annual-plan,0,2026-12-08,AI Agent
+Sauvageduck24/CV-UMA-AGENT,0,2026-12-08,AI Agent
+Neon-Flower/nf-harness,0,2026-12-08,AI Agent
+freshlasagna/context-overlay,0,2026-12-08,AI Agent
+neilsonh/work-process,0,2026-12-08,AI Agent
+ThavDesignStudio/gifts,0,2026-12-08,AI Agent
+freesialuo/google-colab-cli-skill,0,2026-12-08,AI Agent
+anmolgautam/agent-board,3,2026-12-08,AI Agent
+YouthRealistic/AgentBrakes,5,2026-12-08,AI Agent
+YiiiMeng/agent-flow-plugin,0,2026-12-08,AI Agent
+niuyuanzhao/claude-workspace,0,2026-12-08,AI Agent
+lucaslobasso/claude-actions,0,2026-12-08,AI Agent
+claudempls/circle-to-search-mac,2,2026-12-08,AI Agent
+Vamp-pire/what-is-that,0,2026-12-08,AI Agent
+singhrohit90/claude-tracker,0,2026-12-08,AI Agent
+iopsystems/systemslab-skills,0,2026-12-08,AI Agent
+tunansong06-png/mcpdiet,0,2026-12-08,AI Agent
+dhanuvanth/productiv-tools-plugin,0,2026-12-08,AI Agent
+MrBogomips/ops-skills,0,2026-12-08,AI Agent
+FabyMoss/ai-shared,0,2026-12-08,AI Agent
+kangmingxuan/gongyu,0,2026-12-08,AI Agent
+hepha-devhub/daily-worklog,0,2026-12-08,AI Agent
+chongivan/dotfiles,0,2026-12-08,AI Agent
+Sampaio-fr/devflow,0,2026-12-08,AI Agent
+suleymansametkaya/quota-panel-windows,0,2026-12-08,AI Agent
+rajjobalia10/jayer-plugin,0,2026-12-08,AI Agent
+armaanarya/mcq-corner-6,0,2026-12-08,AI Agent
+aioue/claude-watch,0,2026-12-08,AI Agent
+krishnakumar-ai-pm/kyc-doc-tracker,0,2026-12-08,AI Agent
+gagreen/skill-articulate,0,2026-12-08,AI Agent
+flor3xx/whatsapp-calendario,0,2026-12-08,AI Agent
+freshlasagna/claude-replay,1,2026-12-08,AI Agent
+rafael-peters/session-id-band,0,2026-12-08,AI Agent
+EvolC-com/claude-plugins,0,2026-12-08,AI Agent
+julieryan-creator/vinted-listing-agent,0,2026-12-08,AI Agent
+panicdna/ocria-nano-skill,0,2026-12-08,AI Agent
+Jinnbo/claude-minecraft-blender-skills,0,2026-12-08,AI Agent
+Asif259/reviewer-subagent,0,2026-12-08,AI Agent
+richiec345/browser-use-ai-portable-x64,0,2026-12-08,AI Agent
+Eymc-Group/Web-browser,0,2026-12-08,AI Agent
+richard-better/quiet-browser-use,0,2026-12-08,AI Agent
+Cyb3rSh4d0w/Krillocity_Cheat,0,2026-12-08,AI Agent
+Anbukumaran9655/CRUD-operation,0,2026-12-08,AI Agent
+seanrobmerriam/voice-browser,0,2026-12-08,AI Agent
+dastonbek8747/AI_Asistant_Agent,0,2026-12-08,AI Agent
+Fxuemis/computer-use,1,2026-12-08,AI Agent
+Phoenix-Rysing/computer-use,0,2026-12-08,AI Agent
+Fukislim/typesafe-computer-use,0,2026-12-08,AI Agent
+wangyudawang1/antigravity-computer-use,0,2026-12-08,AI Agent
+doujzc/computer-use-plugins,0,2026-12-08,AI Agent
+typex1/linux-computer-use,0,2026-12-08,AI Agent
+SchrodingerZhu/niri-computer-use,1,2026-12-08,AI Agent
+ElliotScully/Dynamic-Decision-Computer-Use,0,2026-12-08,Multi-modal
+mosesmrima/linux-native-computer-use,0,2026-12-08,AI Agent
+doujzc/dsh-computer-use-openjiuwen,0,2026-12-08,AI Agent
+sachdevaethan5-prog/remote-computer-use-skill,0,2026-12-08,AI Agent
+gatewayrelay/qwen3-computer-use-portable-studio,0,2026-12-08,AI Agent
+DDDDDDKing/Code-of-Television-Viewing-and-Computer-Use-With-Depression,0,2026-12-08,AI Agent
+arach/t3-cua,0,2026-12-08,AI Agent
+ivangrozz522-stack/neon-atlas,0,2026-12-08,AI Agent
+suyash200247/rock-paper-scissor-python,0,2026-12-08,AI Agent
+allen40213/sentinel-ae,0,2026-12-08,AI Agent
+Halluminate/EuterpeBench,0,2026-12-08,AI Agent
+jiaruijackieli/cua-reliability,0,2026-12-08,AI Agent
+avikj/designworld-hyperactivity,0,2026-12-08,AI Agent
+melon-work/water,1,2026-12-08,AI Agent
+nidupt8050-source/Kinetic,0,2026-12-08,AI Agent
+ever-works/awesome-ai-agents,0,2026-12-08,AI Agent
+Ali241124/OmniPilot,0,2026-12-08,AI Agent
+Prasunnandi/paged-speculative-vllm-sim,0,2026-12-08,Speculative Model
+Creator101-commits/llm-inference-router,0,2026-12-08,Speculative Model
+zaixincheng174-ai/speculative-decoding-calibration-limits,0,2026-12-08,Speculative Model
+fdb20/verified-selfspec,0,2026-12-08,Speculative Model
+devpatelio/livedraft,1,2026-12-08,Speculative Model
+menghuanshiguang/Aoyuon-Shadow-Decoder,0,2026-12-08,Speculative Model
+AlbertYang514/local-model-serve,0,2026-12-08,Speculative Model
+FlyingPotato437/mini-vllm,0,2026-12-08,Speculative Model
+balaena01/llama-sandwich,0,2026-12-08,Speculative Model
+qwsvd/yuxin-decode,0,2026-12-08,Speculative Model
+iamtatsuki05/matryoshka-core-lm,0,2026-12-08,Speculative Model
+austindixson/throttlelm,0,2026-12-08,Speculative Model
+Yashit2005/mini-llm-inference-engine,0,2026-12-08,Speculative Model
+milano011/M.I.K.A.---Research,0,2026-12-08,Speculative Model
+matteo101man/rtx3090-llm-inference-fast,0,2026-12-08,Speculative Model
+FlashSpec-AI/flashspec-qwen4,1,2026-12-08,Speculative Model
+jwyjohn/qwen4-35b-a3b-mi50,0,2026-12-08,Speculative Model
+zhaohb/qwen4_35b_a3b.rt,1,2026-12-08,Speculative Model
+javiercplus/Onion-gguf,1,2026-12-08,Speculative Model
+axiom4/metalmoe,0,2026-12-08,Speculative Model
+FlashSpec-AI/flashspec-qwen-38fn,0,2026-12-08,Speculative Model
+Lumnus/Qwen4-35B-A3B-Dflash2-INT8,0,2026-12-08,Speculative Model
+Lumnus/Qwen3.8-Flash-Next-DFlash2-INT8,0,2026-12-08,Speculative Model
+wenunstar/medusa,0,2026-12-08,Speculative Model
+alencshaji/Medusa-,0,2026-12-08,Speculative Model
+sebxs679/blue-launch-medusaIV-final,0,2026-12-08,Speculative Model
+lucidevcodigo/desafio-medusa,0,2026-12-08,Speculative Model
+Ralzi-Cyber/auditoria-medusa-kali.,0,2026-12-08,Speculative Model
+SamuelOrtizV/medusa-atlas,0,2026-12-08,Speculative Model
+restevesh-sys/PERSONAL-medusa,1,2026-12-08,Speculative Model
+karkavelrajaj-coder/medusa-news,0,2026-12-08,Speculative Model
+lucaspilotas/medusa-bruteforce-lab,0,2026-12-08,Speculative Model
+biancasilvab/pentest-medusa-lab,0,2026-12-08,Speculative Model
+opencue/medusa-ai-traffic,0,2026-12-08,Speculative Model
+aiteklabs/medusa-plugin-paypal,0,2026-12-08,Speculative Model
+vitoriabya91-lang/auditoria-seguranca-medusa,0,2026-12-08,Speculative Model
+aiteklabs/medusa-plugin-revolut,0,2026-12-08,Speculative Model
+Theux-Zill/forca-bruta-kali-medusa,0,2026-12-08,Speculative Model
+noejunior299/medusa-lab-brute-force,0,2026-12-08,Speculative Model
+VarleiRueda/brute-force-medusa-kali,0,2026-12-08,Speculative Model
+rafaelqueiroxz/bruteforce-usando-kali-medusa,0,2026-12-08,Speculative Model
+belafronte/medusa-kali-brute-force,0,2026-12-08,Speculative Model
+Juniortome/dio-forca-bruta-medusa,0,2026-12-08,Speculative Model
+Miguel-Belonci/kali-medusa-bruteforce-lab,0,2026-12-08,Speculative Model
+Pablo-pro369/dio-brute-force-medusa,0,2026-12-08,Speculative Model
+rlcbraga/kali-medusa-bruteforce-lab,0,2026-12-08,Speculative Model
+Chuchola/medusa_apartment_booking_demo,0,2026-12-08,Speculative Model
+wellingtonfgr/medusa-auth-audit-lab,0,2026-12-08,Speculative Model
+vidigaljr/Bruteforce-kali-medusa-dio,0,2026-12-08,Speculative Model
+laissouzaferreira/desafio-santander-ciberseguranca-medusa,0,2026-12-08,Speculative Model
+DimeffcBag/projeto_final-seguran-a,0,2026-12-08,Speculative Model
+DimeffcBag/meu_laboratorio_kali,0,2026-12-08,Speculative Model
+LeonardoYamaba/kali-medusa-brute-force-lab,0,2026-12-08,Speculative Model
+TaysonDiego/dio-lab-brute-force-medusa,0,2026-12-08,Speculative Model
+sakura245infinita-glitch/pentest-smb-medusa-metasploitable2,0,2026-12-08,Speculative Model
+caio2009smelo-netizen/dio-ciber-medusa-brute-force,0,2026-12-08,Speculative Model
+nicao011/brute-force-medusa-kali-linux,0,2026-12-08,Speculative Model
+Thiago-devlog/desafio-brute-force-medusa-kali,0,2026-12-08,Speculative Model
+jochoamontano/MEDUSA-Business-Intelligence-Platform-Public,0,2026-12-08,Speculative Model
+Avellinol/lab-brute-force-medusa-kali,0,2026-12-08,Speculative Model
+GuiC1ntra/brute-force-medusa-kali-lab,0,2026-12-08,Speculative Model
+joaojohn/virtualbox-lab-medusa-kali-dio,0,2026-12-08,Speculative Model
+brunocalderon/courier-rates,0,2026-12-08,Speculative Model
+CarlosHNB/bruteforce,0,2026-12-08,Speculative Model
+filipefelixm/-Simulando-um-Ataque-de-Brute-Force-de-Senhas-com-Medusa-e-Kali-Linux,0,2026-12-08,Speculative Model
+pedrohenriquezanella/BootcampSantanderCyberseguranca-BruteForceComMedusaNoKaliLinux,0,2026-12-08,Speculative Model
+falcao1387/brute-force-security-lab,0,2026-12-08,Speculative Model
+ArthurSous4/santander-cybersecurity-bootcamp-dio,1,2026-12-08,Speculative Model
+bhanuprakash-321/resolveai-agentic-commerce,0,2026-12-08,Speculative Model
+mhaskar/pyodide-loader-notes,0,2026-12-08,Speculative Model
+p1r4t4s/brute-force-pentest-lab,0,2026-12-08,Speculative Model
+gustavotome63/desafio1-bruteforce-DIO,0,2026-12-08,Speculative Model
+29prejsilva/EaglerCraft,0,2026-12-08,Speculative Model
+athomps34devices-cell/EagleHTML,0,2026-12-08,Speculative Model
+neevbindra2013-netizen/EaglerCraft,0,2026-12-08,Speculative Model
+scarletfern/eagle-pro-config,0,2026-12-08,Speculative Model
+wedekingluxrylan-eng/eaglercraft26.3,0,2026-12-08,Speculative Model
+jpolecas000/Minecraft---EaglerCraftX,0,2026-12-08,Speculative Model
+julyanghar/efficient-eagle3-training,0,2026-12-08,Speculative Model
+EagleLite810/EagleLite810.github.io,0,2026-12-08,Speculative Model
+Camsystephenpixel/EAGLE-AI,0,2026-12-08,Speculative Model
+James0219Coder/eagler,0,2026-12-08,Speculative Model
+CloudCorpRecords/eagleplans,0,2026-12-08,Speculative Model
+alexxhchen-nu/eagle-embed,0,2026-12-08,Speculative Model
+Muddasiritgithub/alvador-eagle,0,2026-12-08,Speculative Model
+KauaHLima/Eagle-Idiomas,0,2026-12-08,Speculative Model
+dmarcelli-afk/gthl-eagles-tracker,0,2026-12-08,Speculative Model
+ArunMeena-MCA/TradeEagle,0,2026-12-08,Speculative Model
+umsani/Eagle-eye,0,2026-12-08,Speculative Model
+EmirhanSaral1903/eagle-library,0,2026-12-08,Speculative Model
+saadcha/eagleeye-lite,0,2026-12-08,Speculative Model
+ones-is-lord/Eagle-eye,0,2026-12-08,Speculative Model
+quesopolisa-ai/SIGHT-CLIENT-EAGLERCRAFT,0,2026-12-08,Speculative Model
+amrobinson43/nested-eagle-page,0,2026-12-08,Speculative Model
+osaidmass2-droid/Eaglesmp-V2,0,2026-12-08,Speculative Model
+Skibidi-Math/eagler-26.3,0,2026-12-08,Speculative Model
+oiewthjsd25/EAGLE_HANGAR_24,0,2026-12-08,Speculative Model
+ewytgsfdx-9652/Aquila-Eagle-Warehouse,0,2026-12-08,Speculative Model
+dmytsy/MetaBar-Eagle,0,2026-12-08,Speculative Model
+ghosttech22/metro-egypt-eagle,0,2026-12-08,Speculative Model
+eagleeyesecurity25/Eagle-eye-security,0,2026-12-08,Speculative Model
+itopaulojr/folheto-ii-torneio-nelson-helio-hebita,0,2026-12-08,Speculative Model
+ElbeEagle/ElbeEagle.github.io,0,2026-12-08,Speculative Model
+kaanparsilgar-alt/Eaglercraft-26.3-Zeus,0,2026-12-08,Speculative Model
+IronEagle87/IronEagle87.github.io,0,2026-12-08,Speculative Model
+MKE-JOE/Thunderbird-Radio,0,2026-12-08,Speculative Model
+Das-Letzte-Kemonomimi/class-ab-audio-amplifier,0,2026-12-08,Speculative Model
+azharSaiph/properties-view,0,2026-12-08,Speculative Model
+FuRongJun-1999/dsh-memory,783,2026-12-08,RAG
+hasanimer/karar-derlemeleri,19,2026-12-08,RAG
+felipebossolani/roadmap-engenharia-ia,58,2026-12-08,RAG
+context-index/ContextIndex,2,2026-12-08,RAG
+Pine4749/enterprise-mind,1,2026-12-08,RAG
+Skull4721/fmcsa-regs-assistant,1,2026-12-08,RAG
+sherawatkamal/grounded-rag-assistant,1,2026-12-08,RAG
+HemanthPotnuru2005/Clario,1,2026-12-08,RAG
+jinwoo1125/ragsql,1,2026-12-08,RAG
+KamiNeko-pre/ShopMind,1,2026-12-08,RAG
+AzlanFaisalRaj/AskMyDoc,1,2026-12-08,RAG
+sunny-stare/Ai-ml-knowledge-ladder,1,2026-12-08,RAG
+grtc97/ai-legal-triage-cascade,1,2026-12-08,RAG
+sxkhbn-ship-it/docpack,1,2026-12-08,RAG
+xureimu-bit/bili-video-rag,1,2026-12-08,RAG
+tomo071/oboro-engine,0,2026-12-08,RAG
+alirezanick66/chavosh-showcase,0,2026-12-08,RAG
+devanshi088/support-rag-agents,0,2026-12-08,RAG
+Yessine-messaoud/Caremind,0,2026-12-08,RAG
+sw-83/haparchida-vectorpdf-json,0,2026-12-08,RAG
+rcortez056-spec/ai-architecture-blueprints,0,2026-12-08,RAG
+dhanushpojjalu/ai-functional-assistant,0,2026-12-08,RAG
+bergvictor/vimplement-mcp-toolkit,0,2026-12-08,RAG
+Frostbyrne/search-parity,0,2026-12-08,RAG
+sxp9387/ResearchIQ,0,2026-12-08,RAG
+vaziozio/iakare-forge,0,2026-12-08,RAG
+uddishverma/supportdesk-ai,0,2026-12-08,RAG
+ncodesbit/rag-service,0,2026-12-08,RAG
+jordnlvr/agent-memory,0,2026-12-08,RAG
+renanlopesumpierre/grok-vault,0,2026-12-08,RAG
+strng-fer/supply-chain-intelligence-copilot,0,2026-12-08,RAG
+bilelhichem/maintiq,0,2026-12-08,RAG
+y2a-git/deepbrief-ai,0,2026-12-08,RAG
+EssamMakarem/MuseAI,0,2026-12-08,RAG
+Insider77Circle/hot-field-cold-ledger,0,2026-12-08,RAG
+AliHamza-Coder/hallucination-guard-rag,0,2026-12-08,RAG
+lesego1005/enterprise-ai-chatbot-platform,0,2026-12-08,RAG
+creekyank/zanpath-doc-to-markdown,0,2026-12-08,RAG
+Gurjit-30/Indian_law_RAG,0,2026-12-08,RAG
+aldiansyahbs/sql-rag-eval-suite,0,2026-12-08,RAG
+Volk-Arch/wavememory,0,2026-12-08,RAG
+elifgunaydin/multimodal-rag-ai-agent-n8n,0,2026-12-08,Multi-modal
+bluehawana/SupportChatBot-RAG-LLM-Demo,0,2026-12-08,RAG
+griin-03/cogniassess-engineering,0,2026-12-08,RAG
+karthik-258-code/campus-rag-guard,0,2026-12-08,RAG
+6espw/documind-ai,0,2026-12-08,RAG
+achrefslim/HealthBot_RAG_Health_Assistant,0,2026-12-08,RAG
+OdegovAndrei/cross-lingual-citation-retrieval,0,2026-12-08,RAG
+sh-bd/local-whatsapp-rag-chatbot,0,2026-12-08,RAG
+JohnnnSinaaa/ServoBench,0,2026-12-08,RAG
+praveshsingh2026/praveshsingh2026.github.io,0,2026-12-08,RAG
+taewonKang1/ai-cs-platform,0,2026-12-08,RAG
+114juan/cite-lens,0,2026-12-08,RAG
+phishnchips007/kuberag,0,2026-12-08,RAG
+Jongbin-kr/Sieve-and-Sage,0,2026-12-08,RAG
+EthanKaiYH/job-copilot,0,2026-12-08,RAG
+salainiyo/xauusd-research-pipeline,0,2026-12-08,RAG
+judgemyai/rag-citation-attribution-auditor,0,2026-12-08,RAG
+varunmamidi/CardAssist-AI-RAG,0,2026-12-08,RAG
+zvporter-ops/transcript-forge,0,2026-12-08,RAG
+piterramon33/hybrid-search-rag,0,2026-12-08,RAG
+sanjayk305/review-grounded-qa,0,2026-12-08,RAG
+yichen11818/pagevm,0,2026-12-08,RAG
+Francesco-Leopizzi/verdict-release-readiness,0,2026-12-08,RAG
+hidayat-io/vectordata-apify-mcp-templates,0,2026-12-08,RAG
+Bersulang/citea,0,2026-12-08,RAG
+yoitao-ai/cited-rag-verifier,0,2026-12-08,RAG
+Vaidik-Pandey/ai-cloud-rag-assistant,0,2026-12-08,RAG
+shuaiyanglab/Smart_Insurance,0,2026-12-08,RAG
+operfivenine/atlas-core,0,2026-12-08,RAG
+jtamtam/odyssey-rag-quiz,0,2026-12-08,RAG
+dev-sushant07/rag-agent-service,0,2026-12-08,RAG
+junhyuk0708/AIStudyRiskPreventionAgent,0,2026-12-08,RAG
+cqz-111/knowgo-travel-agent,0,2026-12-08,RAG
+LLnaive/medpulse-clinical-rag,0,2026-12-08,RAG
+Gopalkholade/Agentic-Career-Resume-Intelligence,0,2026-12-08,RAG
+CHINMAY-A007/ai-calling-platform,0,2026-12-08,RAG
+florent-haffner/bibliography,0,2026-12-08,RAG
+ThalysonPin/agente-pessoal,0,2026-12-08,RAG
+114juan/factcheck-lens,0,2026-12-08,RAG
+runiaqq/call-qa-agent,0,2026-12-08,RAG
+MIshaqButt/fastapi-hybrid-rag-starter,0,2026-12-08,RAG
+Vineet4265/enterprise-rag-assistant,0,2026-12-08,RAG
+mahimn01/lmf-clp,0,2026-12-08,RAG
+SoraMaemesa01/askbase,0,2026-12-08,RAG
+ayunater/capstone-rag,0,2026-12-08,RAG
+Suneeth12/ctx-pack,0,2026-12-08,RAG
+ShrishtiR24/Smart-Assistant-,0,2026-12-08,RAG
+AskLingShu/lingshu-classics-mcp,0,2026-12-08,RAG
+rayhanenouri/quality-review-agent,0,2026-12-08,RAG
+mbalbuquerque/marcelo360,0,2026-12-08,RAG
+asreshmakar25/docqa,0,2026-12-08,RAG
+Khushi140303/findash-showcase,0,2026-12-08,RAG
+dhanushreekj/StudyBot-AI-Powered-PDF-Chatbot,0,2026-12-08,RAG
+TalYanai/sti-war-room,0,2026-12-08,RAG
+sharyati/signalmind,0,2026-12-08,RAG
+kyawhtinnaymyo/hr-ai-demo,0,2026-12-08,RAG
+ahamadaislahoudine-pixel/assistant-rag-support,0,2026-12-08,RAG
+JiaysTM17/bao-tang-3d,0,2026-12-08,RAG
+D77-jpg/GlobalCRM,0,2026-12-08,RAG
+daria-furmaniak/paragraf,0,2026-12-08,RAG
+bks1984/ai-product-metrics,0,2026-12-08,RAG
+hyper-open/aide,0,2026-12-08,RAG
+Vaibhav007-star/research-paper-assistant,0,2026-12-08,RAG
+madonamero8-ship-it/private-arabic-local-rag,0,2026-12-08,RAG
+praveshsingh2026/.github,0,2026-12-08,RAG
+HNUXCH/glucopilot,0,2026-12-08,RAG
+FabricioGomes03/assistente-irpf-rag,0,2026-12-08,RAG
+MennaAtef2020/vet-knowledge-agent,0,2026-12-08,RAG
+SHAAY191441990/jingwen-rag,0,2026-12-08,RAG
+HitaloUzan/1IAST-Tech-Challenge-Fase-4,0,2026-12-08,RAG
+im-sami/CoursePilotAI,0,2026-12-08,RAG
+Hello-Word-JAVA/aegis-ecom-support-ai,0,2026-12-08,RAG
+awww1233/ai-application-research-journal,0,2026-12-08,RAG
+xiaohuajia2005/agent-talent-match,0,2026-12-08,RAG
+pecosta23/rag-docs-br,0,2026-12-08,RAG
+PabloIan92/page-to-llm-markdown-clipper,0,2026-12-08,RAG
+snehabasker/bioresearch-agent,0,2026-12-08,RAG
+QWERAAAAAA/queryweave,0,2026-12-08,RAG
+isha271/DocumentPro,0,2026-12-08,RAG
+Shashank7000/incident-triage-agent,0,2026-12-08,RAG
+Autism-OvO/rag-evidence-probes,0,2026-12-08,RAG
+Bidarva/paperpilot-rag,0,2026-12-08,RAG
+roohiibbindal/vuln-triage-copilot,0,2026-12-08,RAG
+dheerajc8073/llmgate,0,2026-12-08,RAG
+RaulAOA/pregunta-docs,0,2026-12-08,RAG
+Prajwaln08/zomato-order-intelligence-platform,0,2026-12-08,RAG
+980468094/ruibiaoAI,0,2026-12-08,RAG
+facundosoria/aulaquest,0,2026-12-08,RAG
+iamashraf/agentic-rag-with-langgraph,0,2026-12-08,RAG
+searlo-tech/searlo-examples,0,2026-12-08,RAG
+wds123w/ai-notes,0,2026-12-08,RAG
+openbailey/factlight,0,2026-12-08,RAG
+anna1001001/roche-limit-ai,0,2026-12-08,RAG
+ncodesbit/rag-web,0,2026-12-08,RAG
+creasework/apify-pdf-ocr-extractor,0,2026-12-08,RAG
+marianoberton/norma,0,2026-12-08,RAG
+RandomDude77777/retrieval-eval-harness,0,2026-12-08,RAG
+ujwal373/agent-blocks,0,2026-12-08,RAG
+ayaebrahim0/expert-bot,0,2026-12-08,RAG
+ghks331/domain-rag-retrieval-benchmark,0,2026-12-08,RAG
+Augustodmo/docmind,0,2026-12-08,RAG
+Frank-zhu2000/mindweave,0,2026-12-08,RAG
+Ramizzx/academic-intelligence-agent,0,2026-12-08,RAG
+FarrellAlfin/RAG-Project,0,2026-12-08,RAG
+KashifKhn/knoveliq,0,2026-12-08,RAG
+GustavoAPuerta/meeting-copilot,0,2026-12-08,RAG
+joshprakyath/insurance-policy-rag,0,2026-12-08,RAG
+ggustin93/llm-wiki-knowledge-base,0,2026-12-08,RAG
+Adversitas/legal-statute-retrieval,0,2026-12-08,RAG
+Vaibhav007-star/autonomous-ai-research-agent,0,2026-12-08,RAG
+Tiioc/apify-doc-to-markdown,0,2026-12-08,RAG
+mk23rd/security-rag-lab,0,2026-12-08,RAG
+techfbi/scraby,0,2026-12-08,RAG
+mohit5783/policy-sentiment-intelligence,0,2026-12-08,RAG
+nordic-cyber-prep/databricks-genai-engineer-associate-2026-study-guide,0,2026-12-08,RAG
+zvporter-ops/context-pack,0,2026-12-08,RAG
+JasonPhoenix0311/M.I.M.I.R,0,2026-12-08,RAG
+maruf215/genai-deepeval-llm-rag-test-automation-framework,0,2026-12-08,RAG
+Ketanbhangale21/hybrid-vs-vector-retrieval,0,2026-12-08,RAG
+ksh000528-netizen/travel-mood,0,2026-12-08,RAG
+GPT-design-123/ai-notes,0,2026-12-08,RAG
+MegaLoverz/load-forecast-tpacode-rag,0,2026-12-08,RAG
+rameenkvr/jansetu-ai,0,2026-12-08,RAG
+ArturasDedinas123/portfolio-balancer-agent,0,2026-12-08,RAG
+cryptoblinx/eu-ai-act-agent,0,2026-12-08,RAG
+iNiketan/ai-ml-notes,0,2026-12-08,RAG
+Sumathi1411venkatesan/enterprise-document-rag,0,2026-12-08,RAG
+tenlean/rag-eval-lab,0,2026-12-08,RAG
+businessmansince2005/citevault,0,2026-12-08,RAG
+zahrafatima9432/secure-rag-llmops,0,2026-12-08,RAG
+wasg99/ai-projects,0,2026-12-08,RAG
+ayaebrahim0/nlp-llm-projects,0,2026-12-08,RAG
+rawabi3/saudi-gov-services-qa,0,2026-12-08,RAG
+0Xuser100/civil-code-llm,0,2026-12-08,RAG
+ananexa/enterprise-knowledge-engine,0,2026-12-08,RAG
+M7MDRAUF/CognifyAI,0,2026-12-08,RAG
+paopaogongfang-lab/company-ops-ai-qa,0,2026-12-08,RAG
+satish812/gst-rag,0,2026-12-08,RAG
+Davidipenny/RAG-Pro,0,2026-12-08,RAG
+s-actom/arcanex-crm,0,2026-12-08,RAG
+JiayiWang0715/ondelune-clienteling-assistant,0,2026-12-08,RAG
+maruf215/genai-ragas-rag-test-automation-framework,0,2026-12-08,RAG
+rahul21chavan/zero-cost-rag,0,2026-12-08,RAG
+Ruzen05/claim-fact-checker,0,2026-12-08,RAG
+bretteeric/mybeat,0,2026-12-08,RAG
+ytyxm123/scamcheck-agent,0,2026-12-08,RAG
+EgeSoysal/awesome-ml-projects,0,2026-12-08,RAG
+test1see21-dot/newspark-ai-chatbot,0,2026-12-08,RAG
+zvporter-ops/sovereign-researcher,0,2026-12-08,RAG
+Aditpatel90/First_grade_literacy_companion,0,2026-12-08,RAG
+HarshK1810/Behoerden-Bot,0,2026-12-08,RAG
+MrJNLiang/docmd-pro,0,2026-12-08,RAG
+Tamilselvan-19/AI-RAG-Services,0,2026-12-08,RAG
+jwad89/benefits-caseworker-copilot,0,2026-12-08,RAG
+PabloIan92/n8n-ai-revenue-workflows,0,2026-12-08,RAG
+Kanvad/ChessRuleRAG,0,2026-12-08,RAG
+Ruzen05/memory-chatbot-rag,0,2026-12-08,RAG
+sureshadi/rag-ladder,0,2026-12-08,RAG
+Haniyahussain/ledgerlens-data-pipeline,0,2026-12-08,RAG
+isha271/aegistrace,0,2026-12-08,RAG
+NikitaSaifullin/tgbot-shop-ai-assistant,0,2026-12-08,RAG
+kukoyiwork-stack/rag-pipeline,0,2026-12-08,RAG
+AnuragRajuSalpe/Rag_AIML_Project1,0,2026-12-08,RAG
+0721master-yhs/data-agent,0,2026-12-08,RAG
+SHAAY191441990/SHAAY191441990,0,2026-12-08,RAG
+s7-hub/llm-leitstand,0,2026-12-08,RAG
+trixster2/StudySystem,0,2026-12-08,RAG
+duycaoxyz/pov-workbench,0,2026-12-08,RAG
+analystai-hq/small-gate-kit,0,2026-12-08,RAG
+iamirenayati/supportpilot-ai,0,2026-12-08,RAG
+ghantapavan93/verity,0,2026-12-08,RAG
+serkannkoc/ai-docs-chatbot,0,2026-12-08,RAG
+runyournode/owui-ui-parity-api,0,2026-12-08,RAG
+dh31223/PolicyAgent,0,2026-12-08,RAG
+dijital-proje/yonetmelik-asistani,0,2026-12-08,RAG
+rg25iv/ragidx,0,2026-12-08,RAG
+lead788/korean-url-to-markdown,0,2026-12-08,RAG
+ibraramin/inf-pipeline,0,2026-12-08,RAG
+sw-83/haparchida-ifc-json,0,2026-12-08,RAG
+rsehgal9/medicare-coverage-assistant,0,2026-12-08,RAG
+Harkfosho/hindsight,0,2026-12-08,RAG
+joshprakyath/hdfc-loan-rag,0,2026-12-08,RAG
+aliazizy/nila-learning-platform,0,2026-12-08,RAG
+cyl121/esg-financial-rag,0,2026-12-08,RAG
+zvporter-ops/cgp,0,2026-12-08,RAG
+hoangthuc701/docs-rag-health-check,0,2026-12-08,RAG
+Vaibhav007-star/personal-knowledge-assistant,0,2026-12-08,RAG
+Vaibhav007-star/medical-literature-research-assistant,0,2026-12-08,RAG
+Louay-Tasga/enterprise-rag-engine,0,2026-12-08,RAG
+pythonlessons/memtrunk,0,2026-12-08,RAG
+giovannichitarrelli/personal-ai-assistant,0,2026-12-08,RAG
+Blossom0220/procure-mate,0,2026-12-08,RAG
+petitoandrea-jpg/energy-regulatory-ai-copilot,0,2026-12-08,RAG
+hyper-open/knowbase,0,2026-12-08,RAG
+mkamranr/paperpilot,0,2026-12-08,RAG
+Racem-H-coder/afi-agentic_public,0,2026-12-08,RAG
+jon-soong-msft/chat-with-your-data-solution-accelerator,0,2026-12-08,RAG
+camilbenameur/ragbench,0,2026-12-08,RAG
+Saivignesh-1177/rag-security-lab,0,2026-12-08,RAG
+ThiagoXavierCP/ai-document-assistant,0,2026-12-08,RAG
+SanidhyaShrivastava/bedrock-docs-rag,0,2026-12-08,RAG
+nikolamilovic1/rag-docs-assistant,0,2026-12-08,RAG
+Lerner98/axiom-rag,0,2026-12-08,RAG
+ajayk-19/Document-Based-Chatbot,0,2026-12-08,RAG
+natchatravijayan-afk/RAG-Assignment,0,2026-12-08,RAG
+shaiknabida27-tech/RAG-Chatbot,0,2026-12-08,RAG
+syauqeesy/rag,0,2026-12-08,RAG
+shaiknabida27-tech/My_RAG-Chatbot,0,2026-12-08,RAG
+Supra-tim/RAG-Retrieval-Augmented-Generation-,0,2026-12-08,RAG
+bekker18/OnPrem-RAG,0,2026-12-08,RAG
+Pantkartik/Uni_retrieval_augmented_generation,0,2026-12-08,RAG
+alwinecor/Graph-Based-Retrieval-Augmented-Generation,0,2026-12-08,RAG
+yassinelamsaaf/-Retrieval-Augmented-Generation-RAG--App,0,2026-12-08,RAG
+Wonder-Dembe/Zaio-RAG-Assignment,0,2026-12-08,RAG
+Indianworldruler/Chambal_Multimodal_RAG,0,2026-12-08,RAG
+mubashir0356/rag-gist,0,2026-12-08,RAG
+ZinebEstifa/Build-a-Retrieval-Augmented-Generation-RAG-App,0,2026-12-08,RAG
+rriddda/contextly-ai,0,2026-12-08,RAG
+Amanjuneja31/secureai-rag-firewall,0,2026-12-08,RAG
+UmukoroG/rag-l1,0,2026-12-08,RAG
+Vhagar181/rag-llm-tool-use-papers,0,2026-12-08,RAG
+Vhagar181/rag-llm-tool-use-papers-2,0,2026-12-08,RAG
+Vhagar181/Cyril-Vallez,0,2026-12-08,RAG
+i267828/evidence-aware-medical-rag-abstention,0,2026-12-08,RAG
+Vhagar181/type-name-lookup-fail,0,2026-12-08,RAG
+johnsimon3110-star/AnimalGPT-A-Retrieval-Augmented-Generation-RAG-Animal-Information-Chatbot,0,2026-12-08,RAG
+ahamshivam36-hash/CampusRAG,0,2026-12-08,RAG
+alekhyavenati2002/RAG_Fundamentals,0,2026-12-08,RAG
+Noctiluxis/UniGuide,1,2026-12-08,RAG
+bitbitly/enterprise-sop-rag,0,2026-12-08,RAG
+ffarazs1/TextRAG-Lab-Research,0,2026-12-08,RAG
+Cristhian465/trailguide-rag,0,2026-12-08,RAG
+sandhya8074/rag-document-qa,0,2026-12-08,RAG
+NikitaSingh453/Engineering-intelligence-hub,0,2026-12-08,RAG
+suyashdabare10/youtube-rag-chatbot,0,2026-12-08,RAG
+baihanxuan/WIREE,0,2026-12-08,RAG
+Habib395685/Gemini-ChromaDB-RAG,0,2026-12-08,RAG
+KaySenior/Solins-RAG,1,2026-12-08,RAG
+me-hub26/rag-knowledge-assistant,0,2026-12-08,RAG
+Rahulkr-1204/Admission-chatbot,1,2026-12-08,RAG
+harshikadarda/intellidocs-ai,0,2026-12-08,RAG
+EasuchandrareensA/rag-document-qa,0,2026-12-08,RAG
+VivekDevHub/RAG-FullStack-AI-Application,0,2026-12-08,RAG
+mayankbhamare/DocuMind,0,2026-12-08,RAG
+Sofian64/cheese-rag-assistant,0,2026-12-08,RAG
+AmeyChitnis/DocuRAG,0,2026-12-08,RAG
+1723909-stack/planet-fitness-customer-satisfaction-analysis,0,2026-12-08,RAG
+AarushArya1/apollo-rag,0,2026-12-08,RAG
+rodrigo-rac2/rag-brazil-national-parks,0,2026-12-08,RAG
+nisha4-ux/PDF-Question-Answering-RAG,0,2026-12-08,RAG
+ro-hitk1/Hybrid-RAG,1,2026-12-08,RAG
+rkannadevara7/customer-retention-rag-copilot,0,2026-12-08,RAG
+hsinpeng/document_extractor,0,2026-12-08,RAG
+jalukurigopi/TCS-GenAI-RAG-Chatbot,0,2026-12-08,RAG
+garibudimanoj-ops/RAG-DocuChat-Flow,0,2026-12-08,RAG
+Om-mudgal/RAG-project,0,2026-12-08,RAG
+omkarkanade8485/RAG-Based-Chatbot,0,2026-12-08,RAG
+shivamSEVEN7/DocuSense,0,2026-12-08,RAG
+yogeshhirapara37/Smart-Gurukul-Maths-AI-RAG-Based-Mathematics-Chatbot,0,2026-12-08,RAG
+Hari2892/ai-document-assistant,0,2026-12-08,RAG
+Garr7Swg/RAG-with-evaluation-pipeline,0,2026-12-08,RAG
+abhishek-mite/Smart-PDF-Knowledge-Assistant,0,2026-12-08,RAG
+Bhalodiya-Khush/RAG-Performance-on-Domain-Specific-Documents,0,2026-12-08,RAG
+anjusreekarnavar/Advanced-RAG-pipeline,0,2026-12-08,RAG
+Mithu0106/GovernAI-RAG-LangChain,0,2026-12-08,RAG
+vishnumolakala-teja/ask-me-something,0,2026-12-08,RAG
+kunalkapoor07/AI-Video-Assistant-with-RAG,0,2026-12-08,RAG
+Ekatskoropud/ai-support-assistant,0,2026-12-08,RAG
+ESpoorthy/CampusIQ-AI,0,2026-12-08,RAG
+RithikaRangappa/NyayaRAG-,0,2026-12-08,RAG
+KushagraSatle/Multi-Document-Knowledge-Assistant,0,2026-12-08,RAG
+dev-with-akash/helpdesk_ai,0,2026-12-08,RAG
+chaitanya-kondemsetti/aegis-rag-rbac,1,2026-12-08,RAG
+Rjt2211/RAG_CHATBOT,0,2026-12-08,RAG
+david12-23/advanced-hybrid-rag-assistant,0,2026-12-08,RAG
+Satwik-2005/Langsmith,0,2026-12-08,RAG
+Ebad15/MediMate-AI,0,2026-12-08,RAG
+Abhiram-rp/SurakshaAI,0,2026-12-08,RAG
+sanjana22032005-cmd/AgentFlow-AI,0,2026-12-08,RAG
+irene2024hub/CampusDesk-AI,0,2026-12-08,RAG
+iamimpeccable/AI-Knowledge-Assistant-Semantic-Retrieval,0,2026-12-08,RAG
+asairamyasri/DocuMind,0,2026-12-08,RAG
+josaad-ctrl/KestrelIQ,0,2026-12-08,RAG
+RahaaMusavi/matbuat-lens,0,2026-12-08,RAG
+Chetson/zod-ai-llm,0,2026-12-08,RAG
+DIGVIJAYGOWDA/Enterprise-IT-Support-Agentic-RAG-Copilot,1,2026-12-08,RAG
+Pulkit-vs07/DUM-E,0,2026-12-08,RAG
+koliomkar363/langchain,0,2026-12-08,RAG
+dhruvchokshi-netizen/study-buddy,0,2026-12-08,RAG
+Ashut1987/agentic-rag-platform-power,0,2026-12-08,RAG
+Rominajahangiri/agentic-rag-document-assistant,0,2026-12-08,RAG
+Haruru0-0/ledgerlens,0,2026-12-08,RAG
+davinsonpoveda/agentic-rag-gemini,0,2026-12-08,RAG
+Msaad80msaad80/peopleops-ai,0,2026-12-08,RAG
+msaid1976/University-HR-Policy-Assistant,0,2026-12-08,RAG
+sankarayinala/TraditionalRAG-vs-AgenticRAG,0,2026-12-08,RAG
+irshad-24/os3-ai-engineer-technical-evaluation,0,2026-12-08,RAG
+Krishnansh-Kothiwal/AgenticRAG,0,2026-12-08,RAG
+mahmoudahmed2004/mahmoudahmed2004,0,2026-12-08,RAG
+saikrishna-dev02/multi-pdf-agentic-rag,0,2026-12-08,RAG
+farhanaliarshad1/farhanaliarshad1.github.io,0,2026-12-08,RAG
+09tejaspatil/Finora-AI,0,2026-12-08,RAG
+SriramYella/patent-intelligence,0,2026-12-08,RAG
+onlyyash/gdpr-copilot,0,2026-12-08,RAG
+branchbee/agentic_rag,0,2026-12-08,RAG
+Rohitdobliyal24/Agentic_RAG,0,2026-12-08,RAG
+Nery37/incident-investigator,0,2026-12-08,RAG
+aryanvector/corporate-decoder-agentic-rag,0,2026-12-08,RAG
+guoyh050208-a11y/guoyh050208-a11y,0,2026-12-08,RAG
+emmanguyen102/law-agentic-rag,0,2026-12-08,RAG
+moatasemmohamed656/kbai-agentic-rag,0,2026-12-08,RAG
+prashik4629/ResearchMind-AI,0,2026-12-08,RAG
+umang005-crypto/Agentic-RAG-realtime,0,2026-12-08,RAG
+bhimashankarkumbar/agentic-rag-docs,0,2026-12-08,RAG
+JaiswalAtharv/mission-09-agentic-rag,0,2026-12-08,RAG
+Anuragsharma5463/Agentic-Rag-Project1,0,2026-12-08,RAG
+deepanshi16856/agentic-rag-knowledge-assistant,0,2026-12-08,RAG
+loalmi/Basic_and_Agentic_RAG,0,2026-12-08,RAG
+SRINIVASTA/pharma-regulated-agentic-rag,0,2026-12-08,RAG
+Soumil-2007/azure-agentic-rag-copilot,0,2026-12-08,RAG
+MananDudhwala/IT-Support-Agentic-RAG,0,2026-12-08,RAG
+nirit-rhein-sariel/ai-n8n-electronics-erp,0,2026-12-08,RAG
+hass-nation/agentic-rag-and-automated-eval-sys,0,2026-12-08,RAG
+Sarthak752008/Enterprise-IT-Support-Agentic-RAG-Copilot,0,2026-12-08,RAG
+Peter-Eshak-Abdo/Medical-and-Pharmacology-Agentic-RAG-System,0,2026-12-08,RAG
+SKT-SAKET/subhadra-ai-assistant,0,2026-12-08,RAG
+HemaBotsa/Agentic---RAG-system-for-banking-policy-and-regulatory-compliance-analysis-,0,2026-12-08,RAG
+Garima-0911/InsightAgent-Agentic-RAG-Assistant-for-Sales-and-Customer-Analytics,0,2026-12-08,RAG
+hazemamor/smartrecruit-ai,0,2026-12-08,RAG
+abdotamer55/tally,0,2026-12-08,RAG
+srijanp56/RakshaNet,0,2026-12-08,RAG
+miScw/ai-notes,0,2026-12-08,RAG
+chistysohail/gcp-multiagent-rag-mcp,0,2026-12-08,RAG
+ItsPriyamSri/helpdesk-agent,0,2026-12-08,RAG
+tanyabajpai/erp-intelligence-copilot,0,2026-12-08,RAG
+hamidraza-bot/ai-support-agent-rag,0,2026-12-08,RAG
+zwiz3616-tech/aegis-platform,0,2026-12-08,RAG
+aurura777/netops-ai,0,2026-12-08,RAG
+clanker25/graphrag,0,2026-12-08,RAG
+Zapadoodle/Graphrag,0,2026-12-08,RAG
+karinaaq/graphrag-poc,0,2026-12-08,RAG
+tunahanerken/arge-graphrag,0,2026-12-08,RAG
+czh881177/hongloumeng-graphrag,0,2026-12-08,RAG
+Paper-sub-Data/graphrag-maintenance-,0,2026-12-08,RAG
+harikishore10/cognito-graphrag,0,2026-12-08,RAG
+serg-kas/secure-graphrag-platform,0,2026-12-08,RAG
+te1995/graphrag-product-catalog-benchmark,0,2026-12-08,RAG
+fakihpunnayoor/graphRAG-EngineeringCopilot,0,2026-12-08,RAG
+jakuco/nutrition-graphrag-milp-system,0,2026-12-08,RAG
+jakuco/jakuco,0,2026-12-08,RAG
+tejas-sarnaik/Daily-AI-Research-Lab,0,2026-12-08,RAG
+SB1lal/Solar-System-KG,0,2026-12-08,RAG
+daanialmirza5/niyam,0,2026-12-08,RAG
+jakuco/food-data-extraction-pipeline,0,2026-12-08,RAG
+clanker25/LightRAG,0,2026-12-08,RAG
+Bianskie/lightrag-2lapisan-indexing,0,2026-12-08,RAG
+IhebMasmoudi/Full-stack-platform-comparing-Classic-RAG-MemVid-style-RAG-and-LightRAG-FastAPI-Angular-,0,2026-12-08,RAG
+DenizEryilmaz/RagFlow,0,2026-12-08,RAG
+ysr666/dsh-vision-router,1316,2026-12-08,Multi-modal
+Tencent/WeMM-Embedding,1854,2026-12-08,Multi-modal
+clevali/dsh-guidedog,2,2026-12-08,Multi-modal
+huh7i5/beforepost,1,2026-12-08,Multi-modal
+penn-src/AudFrame,1,2026-12-08,Multi-modal
+curo22/dsh-claude-parity,0,2026-12-08,Multi-modal
+DiegoRojasVera2002/lancedb-clip-image-search,0,2026-12-08,Multi-modal
+Data-XiaoYu/paper-writing-spec,0,2026-12-08,Multi-modal
+auroralab-art/YOLOVO,0,2026-12-08,Multi-modal
+elifgunaydin/multimodal-rag-ai-agent-n8n,0,2026-12-08,Multi-modal
+Rolt-c/wasl,0,2026-12-08,Multi-modal
+derrickqin/openai-realtime-cloud-support-agent,0,2026-12-08,Multi-modal
+Jackknifer/imu-llm-adapters,0,2026-12-08,Multi-modal
+cqz-111/QShop-VL,0,2026-12-08,Multi-modal
+auroralab-art/YOLOMM-RTDETRMM,0,2026-12-08,Multi-modal
+zhipeng-chen-d/minicpm-v-webchat,0,2026-12-08,Multi-modal
+mofei-114/astrbot_plugin_video_watch,0,2026-12-08,Multi-modal
+Javier-Morenosa/RotBench,0,2026-12-08,Multi-modal
+lxsxyxjh/hermes-antigravity-subscription,0,2026-12-08,Multi-modal
+pierrebrunelle/pixeltable-velodrome-lap-timing,0,2026-12-08,Multi-modal
+isenlink/thor-pico-qwen4-mm,0,2026-12-08,Multi-modal
+aihubmax/multimodal-cookbook,0,2026-12-08,Multi-modal
+Bertrand-noubissi/ocr-vision-language-benchmark,0,2026-12-08,Multi-modal
+Creator101-commits/traffic-vlm,0,2026-12-08,Multi-modal
+zhangdongwei111/spvla-Research,0,2026-12-08,Multi-modal
+CarlaJSilva/TCC---Aplica-o-de-Vision-Language-Models-para-Anota-o-Semiautom-tica-de-Datasets-Visuais,0,2026-12-08,Multi-modal
+vishnusathwikreddy/SPIRO,0,2026-12-08,Multi-modal
+Mazewu/MGVLTrack,0,2026-12-08,Multi-modal
+EschatiaLabs/Deixis,2,2026-12-08,Multi-modal
+arashakb/GlanceDrive,0,2026-12-08,Multi-modal
+GlanceDrive/glancedrive.github.io,0,2026-12-08,Multi-modal
+XXinLiu/Gaia-VLA-project,0,2026-12-08,Multi-modal
+zhanghrswpu/HT-CoGuide,0,2026-12-08,Multi-modal
+fdu-farm/EM-Agent,0,2026-12-08,Multi-modal
+Kmiks/Visual-Document-Poisioning,0,2026-12-08,Multi-modal
+kfl434/scientific-claim-faithfulness-vlm,0,2026-12-08,Multi-modal
+Source-Roc/GVL-FF,0,2026-12-08,Multi-modal
+Maplesflower/CLASP-AAAI27,0,2026-12-08,Multi-modal
+liaoyun07/FedGSA,0,2026-12-08,Multi-modal
+alessiopgg/magnani_document_classification,0,2026-12-08,Multi-modal
+ngo-binh0108/vlm-vision-toolkit,0,2026-12-08,Multi-modal
+dongbro-png/dog-training-video-judge,0,2026-12-08,Multi-modal
+ElliotScully/Dynamic-Decision-Computer-Use,0,2026-12-08,Multi-modal
+Raja526/topovision-2b,0,2026-12-08,Multi-modal
+chauhansachin13/cross-embodiment-vla-world-model,0,2026-12-08,Multi-modal
+Rtwotwo/Awesome-Autonomous-Embodied-Research,0,2026-12-08,Multi-modal
+rollingedition/book-document-parsing-and-extraction,0,2026-12-08,Multi-modal
+PAI-SG-Workshop/VLM_Decoder_SmolVLM2,0,2026-12-08,Multi-modal
+LoveleenGaur/metadata-conflict-vlm,0,2026-12-08,Multi-modal
+srazniewski/VLMpedia,0,2026-12-08,Multi-modal
+YouknowwhoA/vlm-harness,0,2026-12-08,Multi-modal
+amap-mobility-intelligence/MapVLM,0,2026-12-08,Multi-modal
+yangchlin/Openwrt-vlmcsd,0,2026-12-08,Multi-modal
+11121161-star/vlm-tui,0,2026-12-08,Multi-modal
+bbhomebmail/openwrt-vlmcsd,0,2026-12-08,Multi-modal
+iskjc/LazyVLM,0,2026-12-08,Multi-modal
+Chandrahas-kasoju/Jetson_VLM,0,2026-12-08,Multi-modal
+ruthsoh/C-Math-VLM,0,2026-12-08,Multi-modal
+FFishy-git/hy_influence_VLM,0,2026-12-08,Multi-modal
+whq-pku1/Awesome-Robotic-VLM,0,2026-12-08,Multi-modal
+tomamateimihaii/mistic-spatial-vlm,0,2026-12-08,Multi-modal
+semanurbudun/vlm-ai-chat,0,2026-12-08,Multi-modal
+contact2nishit/VLM-vision-harness,0,2026-12-08,Multi-modal
+UT-Team-Chun/bridge-inspection-vlm,0,2026-12-08,Multi-modal
+han-jihyun/hint-vlm-floor,0,2026-12-08,Multi-modal
+fenxichun/FoodLens-VLM,0,2026-12-08,Multi-modal
+XuweiyiChen/vlm-arm-viewer,0,2026-12-08,Multi-modal
+11121161-star/obsidian-vlm-vision,0,2026-12-08,Multi-modal
+SomaFon/vlm-eval-guard,0,2026-12-08,Multi-modal
+SiddAgarwal003/vlm-lora-ablation-pipeline,0,2026-12-08,Multi-modal
+manhtuongqt/Uncertainty_for_spaital_VLM,0,2026-12-08,Multi-modal
+ghorsaineswarup/fine-grained-vlm-benchmark,0,2026-12-08,Multi-modal
+Hridayesh68/vlm-job-application-agent,0,2026-12-08,Multi-modal
+PAI-SG-Workshop/Benchmark_VLM_VLA_Integrity,0,2026-12-08,Multi-modal
+workcaominh-gif/vlm-collision-alerts-negative,0,2026-12-08,Multi-modal
+PAI-SG-Workshop/Dataset_Synthetic_VLM_VLA,0,2026-12-08,Multi-modal
+PAI-SG-Workshop/VLM_Decoder_Qwen3_5,0,2026-12-08,Multi-modal
+PAI-SG-Workshop/VLM_EncoderDecoder_Florence2,0,2026-12-08,Multi-modal
+ejajmahmud/vlm-tile-patch-token-meter,0,2026-12-08,Multi-modal
+PAI-SG-Workshop/VLM_Decoder_Qwen3_VL,0,2026-12-08,Multi-modal
+PAI-SG-Workshop/VLM_Decoder_InternVL3_5,0,2026-12-08,Multi-modal
+rafaa-sf/elevavision,0,2026-12-08,Multi-modal
+hirusha-adi/cactus-mirage-live-demo,0,2026-12-08,Multi-modal
+HodsonTech/mlxtui,0,2026-12-08,Multi-modal
+ttyon/korean-rag-bench,0,2026-12-08,Multi-modal
+Stoveqin/CLAS,0,2026-12-08,Multi-modal
+jayaylee/ReCaP,2,2026-12-08,Multi-modal
+th100129/traffic-accident-agent,0,2026-12-08,Multi-modal
+robolive-latent2target/RoboLive,0,2026-12-08,Multi-modal
+Gilssom/GameOpsAgent,0,2026-12-08,Multi-modal
+ttyon/doc-agents,0,2026-12-08,Multi-modal
+ml-rust/cfdr,0,2026-12-08,Multi-modal
+l1zp/awesome-ai4s-llm-benchmarks,1,2026-12-08,Multi-modal
+dotheg01/kfood-guide,0,2026-12-08,Multi-modal
+ashishshroti14/ashishshroti14.github.io,0,2026-12-08,Multi-modal
+wd-Su/self-hosted-extract-review,0,2026-12-08,Multi-modal
+ksh000528-netizen/small-text-vqa,0,2026-12-08,Multi-modal
+CVI-yangwn/Med-Methods,0,2026-12-08,Multi-modal
+rntqkdl/boltsafe-capstone,0,2026-12-08,Multi-modal
+liuy2839/ReKep-runner,0,2026-12-08,Multi-modal
+XQXZ1028/dsh-photo-organizer,0,2026-12-08,Multi-modal
+vandrak/2gb-vram-llm-orchestrator,0,2026-12-08,Multi-modal
+tapis-dev/tapis,0,2026-12-08,Multi-modal
+LeowBrandon/Generalist-Gaming-Agent,0,2026-12-08,Multi-modal
+Euler5151/Table-RAG-Competition,0,2026-12-08,Multi-modal
+Khiemdang2512/MABSA-ReviewLens,0,2026-12-08,Multi-modal
+ducmaianh/Visual-Question-Answering,0,2026-12-08,Multi-modal
+wangchao7287/VideoMind,0,2026-12-08,Multi-modal
+YizJia/liverefer,0,2026-12-08,Multi-modal
