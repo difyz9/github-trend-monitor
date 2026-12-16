@@ -1,9 +1,9 @@
 name: Daily Trend Report
 
 on:
-  schedule:
+  # schedule:
     # 09:00 China Standard Time (UTC+8)
-    - cron: "0 1 * * *"
+    # - cron: "0 1 * * *"
   workflow_dispatch:
 
 permissions:
